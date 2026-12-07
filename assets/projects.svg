@@ -109,57 +109,47 @@
 <path d="M50.9 246.4 Q50.1 189.5 49.3 80.4" fill="none" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="3 7"/>
 <rect x="32.4" y="64.8" width="260" height="132" rx="12" fill="#050713" stroke="#8b6cff" stroke-opacity=".35"/>
 <rect x="28.0" y="55.2" width="260" height="132" rx="12" fill="#0e1233" fill-opacity=".84" stroke="#22d3ee" stroke-opacity=".28"/>
-<circle cx="49.3" cy="80.4" r="20.1" fill="#ffd98a" opacity=".13"/>
-<path d="M49.296 68.752Q49.296 80.368 60.912 80.368Q49.296 80.368 49.296 91.984Q49.296 80.368 37.68 80.368Q49.296 80.368 49.296 68.752Z" fill="#ffd98a" opacity="1"/>
+<circle cx="49.3" cy="80.4" r="20.5" fill="#ffd98a" opacity=".13"/>
+<path d="M49.296 68.5342Q49.296 80.368 61.1298 80.368Q49.296 80.368 49.296 92.20179999999999Q49.296 80.368 37.462199999999996 80.368Q49.296 80.368 49.296 68.5342Z" fill="#ffd98a" opacity="1"/>
 <circle cx="49.3" cy="80.4" r="2.2" fill="#fff"/>
-<text x="80.3" y="86.2" class="serif" font-size="18.4" fill="#e8ebff">AyurvedaAI</text>
-<text x="80.3" y="107.5" class="mono" font-size="11.6" fill="#22d3ee">project</text>
-<text x="80.3" y="130.7" class="sans" font-size="12.6" fill="#9aa3cc">Full-stack ML Dosha predictor</text>
-<text x="80.3" y="148.1" class="sans" font-size="12.6" fill="#9aa3cc">with explainable results.</text>
+<text x="80.3" y="86.2" class="serif" font-size="18.4" fill="#e8ebff">Portfolio_New</text>
+<text x="80.3" y="107.5" class="mono" font-size="11.6" fill="#22d3ee">TypeScript, 1 stars</text>
 <rect x="334.2" y="46.4" width="260" height="132" rx="12" fill="#050713" stroke="#8b6cff" stroke-opacity=".35"/>
 <rect x="327.5" y="39.1" width="260" height="132" rx="12" fill="#0e1233" fill-opacity=".84" stroke="#22d3ee" stroke-opacity=".28"/>
-<circle cx="349.8" cy="65.5" r="21.1" fill="#ffd98a" opacity=".13"/>
-<path d="M349.808 53.296Q349.808 65.464 361.976 65.464Q349.808 65.464 349.808 77.632Q349.808 65.464 337.64 65.464Q349.808 65.464 349.808 53.296Z" fill="#ffd98a" opacity="1"/>
+<circle cx="349.8" cy="65.5" r="21.9" fill="#ffd98a" opacity=".13"/>
+<path d="M349.808 52.83969999999999Q349.808 65.464 362.4323 65.464Q349.808 65.464 349.808 78.0883Q349.808 65.464 337.1837 65.464Q349.808 65.464 349.808 52.83969999999999Z" fill="#ffd98a" opacity="1"/>
 <circle cx="349.8" cy="65.5" r="2.2" fill="#fff"/>
-<text x="382.3" y="71.5" class="serif" font-size="19.3" fill="#e8ebff">CryptoViz</text>
-<text x="382.3" y="93.9" class="mono" font-size="12.2" fill="#22d3ee">TypeScript</text>
-<text x="382.3" y="118.2" class="sans" font-size="13.2" fill="#9aa3cc">Client-side Next.js cipher</text>
-<text x="382.3" y="136.4" class="sans" font-size="13.2" fill="#9aa3cc">visualizer on Web Workers.</text>
+<text x="382.3" y="71.5" class="serif" font-size="19.3" fill="#e8ebff">Dosha-Predictor</text>
+<text x="382.3" y="93.9" class="mono" font-size="12.2" fill="#22d3ee">TypeScript, 2 stars</text>
 <rect x="627.6" y="39.2" width="260" height="132" rx="12" fill="#050713" stroke="#8b6cff" stroke-opacity=".35"/>
 <rect x="620.0" y="32.8" width="260" height="132" rx="12" fill="#0e1233" fill-opacity=".84" stroke="#22d3ee" stroke-opacity=".28"/>
-<circle cx="642.7" cy="59.6" r="21.5" fill="#ffd98a" opacity=".13"/>
-<path d="M642.704 47.248Q642.704 59.632 655.088 59.632Q642.704 59.632 642.704 72.01599999999999Q642.704 59.632 630.3199999999999 59.632Q642.704 59.632 642.704 47.248Z" fill="#ffd98a" opacity="1"/>
+<circle cx="642.7" cy="59.6" r="22.3" fill="#ffd98a" opacity=".13"/>
+<path d="M642.704 46.78359999999999Q642.704 59.632 655.5523999999999 59.632Q642.704 59.632 642.704 72.4804Q642.704 59.632 629.8556 59.632Q642.704 59.632 642.704 46.78359999999999Z" fill="#ffd98a" opacity="1"/>
 <circle cx="642.7" cy="59.6" r="2.2" fill="#fff"/>
-<text x="675.7" y="65.8" class="serif" font-size="14.4" fill="#e8ebff">GraphRAG-Research-Assistant</text>
-<text x="675.7" y="88.5" class="mono" font-size="12.4" fill="#22d3ee">Python</text>
-<text x="675.7" y="113.3" class="sans" font-size="13.4" fill="#9aa3cc">Domain-agnostic multi-agent RAG</text>
-<text x="675.7" y="131.9" class="sans" font-size="13.4" fill="#9aa3cc">pipeline.</text>
+<text x="675.7" y="65.8" class="serif" font-size="19.6" fill="#e8ebff">AlgoViz</text>
+<text x="675.7" y="88.5" class="mono" font-size="12.4" fill="#22d3ee">TypeScript, 2 stars</text>
 <rect x="613.8" y="225.6" width="260" height="132" rx="12" fill="#050713" stroke="#8b6cff" stroke-opacity=".35"/>
 <rect x="608.5" y="216.9" width="260" height="132" rx="12" fill="#0e1233" fill-opacity=".84" stroke="#22d3ee" stroke-opacity=".28"/>
-<circle cx="630.2" cy="242.5" r="20.5" fill="#ffd98a" opacity=".13"/>
-<path d="M630.192 230.704Q630.192 242.536 642.024 242.536Q630.192 242.536 630.192 254.368Q630.192 242.536 618.36 242.536Q630.192 242.536 630.192 230.704Z" fill="#ffd98a" opacity="1"/>
+<circle cx="630.2" cy="242.5" r="28.6" fill="#ffd98a" opacity=".13"/>
+<path d="M630.192 226.04515Q630.192 242.536 646.68285 242.536Q630.192 242.536 630.192 259.02685Q630.192 242.536 613.70115 242.536Q630.192 242.536 630.192 226.04515Z" fill="#ffd98a" opacity="1"/>
 <circle cx="630.2" cy="242.5" r="2.2" fill="#fff"/>
-<text x="661.7" y="248.5" class="serif" font-size="18.7" fill="#e8ebff">RAGPilot</text>
-<text x="661.7" y="270.1" class="mono" font-size="11.8" fill="#22d3ee">Python</text>
-<text x="661.7" y="293.8" class="sans" font-size="12.8" fill="#9aa3cc">Semantic caching and cost-aware</text>
-<text x="661.7" y="311.6" class="sans" font-size="12.8" fill="#9aa3cc">routing for RAG.</text>
+<text x="661.7" y="248.5" class="serif" font-size="18.7" fill="#e8ebff">CryptoViz</text>
+<text x="661.7" y="270.1" class="mono" font-size="11.8" fill="#22d3ee">TypeScript, 21 stars</text>
 <rect x="336.6" y="211.2" width="260" height="132" rx="12" fill="#050713" stroke="#8b6cff" stroke-opacity=".35"/>
 <rect x="329.5" y="204.3" width="260" height="132" rx="12" fill="#0e1233" fill-opacity=".84" stroke="#22d3ee" stroke-opacity=".28"/>
-<circle cx="352.0" cy="230.9" r="21.3" fill="#ffd98a" opacity=".13"/>
-<path d="M351.984 218.608Q351.984 230.872 364.248 230.872Q351.984 230.872 351.984 243.13600000000002Q351.984 230.872 339.71999999999997 230.872Q351.984 230.872 351.984 218.608Z" fill="#ffd98a" opacity="1"/>
+<circle cx="352.0" cy="230.9" r="21.7" fill="#ffd98a" opacity=".13"/>
+<path d="M351.984 218.37805Q351.984 230.872 364.47794999999996 230.872Q351.984 230.872 351.984 243.36595000000003Q351.984 230.872 339.49005 230.872Q351.984 230.872 351.984 218.37805Z" fill="#ffd98a" opacity="1"/>
 <circle cx="352.0" cy="230.9" r="2.2" fill="#fff"/>
-<text x="384.7" y="237.0" class="serif" font-size="19.4" fill="#e8ebff">SentinelAI</text>
-<text x="384.7" y="259.5" class="mono" font-size="12.3" fill="#22d3ee">Python</text>
-<text x="384.7" y="284.0" class="sans" font-size="13.3" fill="#9aa3cc">Safety-first agentic</text>
-<text x="384.7" y="302.4" class="sans" font-size="13.3" fill="#9aa3cc">cybersecurity assistant.</text>
+<text x="384.7" y="237.0" class="serif" font-size="19.4" fill="#e8ebff">SMAQMS</text>
+<text x="384.7" y="259.5" class="mono" font-size="12.3" fill="#22d3ee">TypeScript, 1 stars</text>
+<text x="384.7" y="284.0" class="sans" font-size="13.3" fill="#9aa3cc">Smart Medical Appointment and</text>
+<text x="384.7" y="302.4" class="sans" font-size="13.3" fill="#9aa3cc">Queue Management System</text>
 <rect x="34.2" y="230.4" width="260" height="132" rx="12" fill="#050713" stroke="#8b6cff" stroke-opacity=".35"/>
 <rect x="29.5" y="221.1" width="260" height="132" rx="12" fill="#0e1233" fill-opacity=".84" stroke="#22d3ee" stroke-opacity=".28"/>
-<circle cx="50.9" cy="246.4" r="20.3" fill="#ffd98a" opacity=".13"/>
-<path d="M50.928 234.736Q50.928 246.42399999999998 62.616 246.42399999999998Q50.928 246.42399999999998 50.928 258.11199999999997Q50.928 246.42399999999998 39.239999999999995 246.42399999999998Q50.928 246.42399999999998 50.928 234.736Z" fill="#ffd98a" opacity="1"/>
+<circle cx="50.9" cy="246.4" r="20.6" fill="#ffd98a" opacity=".13"/>
+<path d="M50.928 234.51684999999998Q50.928 246.42399999999998 62.83515 246.42399999999998Q50.928 246.42399999999998 50.928 258.33115Q50.928 246.42399999999998 39.020849999999996 246.42399999999998Q50.928 246.42399999999998 50.928 234.51684999999998Z" fill="#ffd98a" opacity="1"/>
 <circle cx="50.9" cy="246.4" r="2.2" fill="#fff"/>
 <text x="82.1" y="252.3" class="serif" font-size="18.5" fill="#e8ebff">VedicWell</text>
-<text x="82.1" y="273.7" class="mono" font-size="11.7" fill="#22d3ee">Python</text>
-<text x="82.1" y="297.1" class="sans" font-size="12.7" fill="#9aa3cc">Ayurvedic wellness app with a</text>
-<text x="82.1" y="314.6" class="sans" font-size="12.7" fill="#9aa3cc">GraphRAG agent.</text>
+<text x="82.1" y="273.7" class="mono" font-size="11.7" fill="#22d3ee">TypeScript, 1 stars</text>
 <rect x=".5" y=".5" width="899" height="359" rx="18" fill="none" stroke="#2a3066"/>
 </svg>
