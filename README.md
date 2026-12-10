@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg?v=6e36e47d" alt="Ark Tandon — Software Engineer, Full-Stack Developer, and AI & Generative AI builder. Cosmic Orbit solar system and live GitHub telemetry." width="100%">
+  <img src="assets/hero.svg?v=5d1b8368" alt="Ark Tandon — Software Engineer, Full-Stack Developer, and AI & Generative AI builder. Cosmic Orbit solar system and live GitHub telemetry." width="100%">
 </p>
 
 ## Brightest Stars
@@ -18,7 +18,7 @@
 ## Technology Constellation
 
 <p align="center">
-  <img src="assets/elements.svg?v=e8931de7" alt="Technology Constellation showing programming language distribution across public repositories" width="100%">
+  <img src="assets/elements.svg?v=677f3701" alt="Technology Constellation showing programming language distribution across public repositories" width="100%">
 </p>
 
 ## Selected Missions

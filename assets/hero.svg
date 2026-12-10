@@ -213,11 +213,11 @@
 <line x1="205.6" y1="428" x2="205.6" y2="478" stroke="#1D202B" stroke-width="1"/>
 <text x="229.6" y="454" class="serif" font-size="28" font-weight="700" fill="#FFD98A">57</text><text x="229.6" y="474" class="mono" font-size="10.5" letter-spacing="0.8" fill="#969DB8">STARS EARNED</text>
 <line x1="375.2" y1="428" x2="375.2" y2="478" stroke="#1D202B" stroke-width="1"/>
-<text x="399.2" y="454" class="serif" font-size="28" font-weight="700" fill="#FFD98A">—</text><text x="399.2" y="474" class="mono" font-size="10.5" letter-spacing="0.8" fill="#969DB8">YEAR CONTRIBUTIONS</text>
+<text x="399.2" y="454" class="serif" font-size="28" font-weight="700" fill="#FFD98A">3,216</text><text x="399.2" y="474" class="mono" font-size="10.5" letter-spacing="0.8" fill="#969DB8">YEAR CONTRIBUTIONS</text>
 <line x1="544.8" y1="428" x2="544.8" y2="478" stroke="#1D202B" stroke-width="1"/>
-<text x="568.8" y="454" class="serif" font-size="28" font-weight="700" fill="#FFD98A">—</text><text x="568.8" y="474" class="mono" font-size="10.5" letter-spacing="0.8" fill="#969DB8">LONGEST STREAK</text>
+<text x="568.8" y="454" class="serif" font-size="28" font-weight="700" fill="#FFD98A">79d</text><text x="568.8" y="474" class="mono" font-size="10.5" letter-spacing="0.8" fill="#969DB8">LONGEST STREAK</text>
 <line x1="714.4" y1="428" x2="714.4" y2="478" stroke="#1D202B" stroke-width="1"/>
 <text x="738.4" y="454" class="serif" font-size="28" font-weight="700" fill="#FFD98A">27</text><text x="738.4" y="474" class="mono" font-size="10.5" letter-spacing="0.8" fill="#969DB8">FOLLOWERS</text>
-<text x="870" y="428" text-anchor="end" class="mono" font-size="9.5" fill="#22D3EE" opacity="0.8">TELEMETRY: REST</text>
+<text x="870" y="428" text-anchor="end" class="mono" font-size="9.5" fill="#22D3EE" opacity="0.8">TELEMETRY: LIVE GRAPHQL</text>
 <rect x=".5" y=".5" width="919" height="519" rx="18" fill="none" stroke="#2A2E3D" stroke-opacity=".85"/>
 </svg>

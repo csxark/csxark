@@ -3,9 +3,9 @@
   "repos": 37,
   "stars": 57,
   "followers": 27,
-  "contribs": null,
-  "streak": null,
-  "contribs_source": "unavailable",
+  "contribs": 3216,
+  "streak": 79,
+  "contribs_source": "graphql",
   "top": [
     {
       "name": "CryptoViz",
@@ -305,48 +305,53 @@
       "name": "LearnIT",
       "stars": 0,
       "forks": 0,
-      "lang": "",
+      "lang": "CSS",
       "homepage": "https://learn-it-six.vercel.app"
     }
   },
   "langs": [
     [
       "TypeScript",
-      47.06,
-      "#3178C6"
-    ],
-    [
-      "Python",
-      20.59,
-      "#3572A5"
+      53.26,
+      "#3178c6"
     ],
     [
       "JavaScript",
-      11.76,
-      "#F1E05A"
+      36.76,
+      "#f1e05a"
+    ],
+    [
+      "Python",
+      4.65,
+      "#3572A5"
+    ],
+    [
+      "PLpgSQL",
+      2.55,
+      "#336790"
     ],
     [
       "HTML",
-      8.82,
-      "#E34C26"
+      1.17,
+      "#e34c26"
     ],
     [
       "CSS",
-      5.88,
-      "#7B5EC4"
-    ],
-    [
-      "C++",
-      2.94,
-      "#F34B7D"
+      0.87,
+      "#663399"
     ],
     [
       "Jupyter Notebook",
-      2.94,
+      0.45,
       "#DA5B0B"
+    ],
+    [
+      "MDX",
+      0.15,
+      "#fcb32c"
     ]
   ],
-  "lang_basis": "repos",
-  "data_source": "rest",
-  "fetched_at": "2026-12-10T09:56:15Z"
+  "lang_basis": "code",
+  "data_source": "graphql",
+  "fetched_at": "2026-12-10T10:01:01Z"
 }
