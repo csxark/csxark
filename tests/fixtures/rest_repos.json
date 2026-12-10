@@ -1,0 +1,42 @@
+[
+  {
+    "name": "CryptoViz",
+    "description": "",
+    "homepage": "https://crypto-viz-liart.vercel.app",
+    "stargazers_count": 21,
+    "forks_count": 96,
+    "pushed_at": "2026-12-01T10:00:00Z",
+    "language": "TypeScript",
+    "fork": false
+  },
+  {
+    "name": "Wealth-Vault",
+    "description": "",
+    "homepage": "",
+    "stargazers_count": 11,
+    "forks_count": 32,
+    "pushed_at": "2026-11-15T10:00:00Z",
+    "language": "JavaScript",
+    "fork": false
+  },
+  {
+    "name": "AlgoViz",
+    "description": "",
+    "homepage": "https://algo-viz-nine.vercel.app",
+    "stargazers_count": 2,
+    "forks_count": 0,
+    "pushed_at": "2026-10-20T10:00:00Z",
+    "language": "TypeScript",
+    "fork": false
+  },
+  {
+    "name": "ForkedRepo",
+    "description": "Should be excluded",
+    "homepage": "",
+    "stargazers_count": 999,
+    "forks_count": 100,
+    "pushed_at": "2026-12-02T10:00:00Z",
+    "language": "Rust",
+    "fork": true
+  }
+]

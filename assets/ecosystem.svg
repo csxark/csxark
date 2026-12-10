@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 388" width="920" height="388" role="img" aria-label="Technical Ecosystem across Frontend, Backend, AI/ML, Databases, Infrastructure, and Dev Tools">
+<defs>
+<radialGradient id="neb-violet" cx="10%" cy="4%" r="60%"><stop offset="0" stop-color="#8B6CFF" stop-opacity=".10"/><stop offset="1" stop-color="#8B6CFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb-cyan" cx="94%" cy="96%" r="55%"><stop offset="0" stop-color="#22D3EE" stop-opacity=".08"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb-gold" cx="70%" cy="38%" r="42%"><stop offset="0" stop-color="#FFD98A" stop-opacity=".06"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun-core"><stop offset="0" stop-color="#FFF7DC"/><stop offset=".38" stop-color="#FFD98A"/><stop offset=".78" stop-color="#FF7A90" stop-opacity=".42"/><stop offset="1" stop-color="#FF7A90" stop-opacity="0"/></radialGradient>
+<linearGradient id="meteor-grad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="35%" stop-color="#22D3EE" stop-opacity=".55"/><stop offset="100%" stop-color="#000000" stop-opacity="0"/></linearGradient>
+<style>
+.tw{animation:tw 5.5s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.22}50%{opacity:.95}}@keyframes shoot{0%{opacity:0;transform:translate(0,0)}3%{opacity:.9}14%{opacity:0;transform:translate(-150px,86px)}100%{opacity:0;transform:translate(-150px,86px)}}.sh{opacity:0;animation:shoot 9s ease-out infinite}@media (prefers-reduced-motion:reduce){.tw,.sh{animation:none}}.sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+</style>
+</defs>
+<rect width="920" height="388" rx="18" fill="#000000"/>
+<rect width="920" height="388" rx="18" fill="url(#neb-violet)"/>
+<rect width="920" height="388" rx="18" fill="url(#neb-cyan)"/>
+<rect width="920" height="388" rx="18" fill="url(#neb-gold)"/>
+<circle cx="91.3" cy="359.8" r="0.75" fill="#F0F2FA" opacity="0.75"/>
+<circle cx="682.4" cy="121.1" r="0.95" fill="#22D3EE" opacity="0.70"/>
+<circle cx="359.1" cy="159.3" r="1.25" fill="#F0F2FA" opacity="0.74"/>
+<circle cx="46.9" cy="94.9" r="0.55" fill="#F0F2FA" opacity="0.51" class="tw" style="animation-delay:1.3s"/>
+<circle cx="461.8" cy="284.9" r="0.75" fill="#F0F2FA" opacity="0.32"/>
+<circle cx="285.1" cy="315.2" r="0.55" fill="#22D3EE" opacity="0.65"/>
+<circle cx="336.1" cy="84.7" r="1.25" fill="#F0F2FA" opacity="0.30" class="tw" style="animation-delay:3.0s"/>
+<circle cx="406.2" cy="121.0" r="0.75" fill="#22D3EE" opacity="0.66"/>
+<circle cx="537.3" cy="282.7" r="1.25" fill="#F0F2FA" opacity="0.65" class="tw" style="animation-delay:4.5s"/>
+<circle cx="639.0" cy="119.8" r="0.95" fill="#FFD98A" opacity="0.27"/>
+<circle cx="416.1" cy="189.2" r="1.25" fill="#F0F2FA" opacity="0.34" class="tw" style="animation-delay:1.2s"/>
+<circle cx="513.2" cy="183.8" r="0.75" fill="#F0F2FA" opacity="0.55"/>
+<circle cx="729.1" cy="277.5" r="0.95" fill="#F0F2FA" opacity="0.66"/>
+<circle cx="515.6" cy="245.7" r="0.55" fill="#F0F2FA" opacity="0.40"/>
+<circle cx="431.9" cy="117.3" r="1.25" fill="#22D3EE" opacity="0.35" class="tw" style="animation-delay:5.2s"/>
+<circle cx="233.0" cy="209.0" r="0.95" fill="#22D3EE" opacity="0.44" class="tw" style="animation-delay:5.4s"/>
+<circle cx="512.5" cy="229.0" r="0.95" fill="#F0F2FA" opacity="0.30"/>
+<circle cx="381.2" cy="54.7" r="0.75" fill="#F0F2FA" opacity="0.36"/>
+<circle cx="35.3" cy="240.1" r="1.25" fill="#22D3EE" opacity="0.64"/>
+<circle cx="702.9" cy="298.5" r="0.55" fill="#F0F2FA" opacity="0.40" class="tw" style="animation-delay:2.0s"/>
+<circle cx="504.2" cy="375.6" r="0.95" fill="#F0F2FA" opacity="0.24"/>
+<circle cx="32.6" cy="287.7" r="0.55" fill="#F0F2FA" opacity="0.56"/>
+<circle cx="642.1" cy="28.0" r="0.55" fill="#F0F2FA" opacity="0.43"/>
+<circle cx="464.8" cy="39.9" r="0.95" fill="#F0F2FA" opacity="0.44"/>
+<circle cx="462.3" cy="298.9" r="0.75" fill="#F0F2FA" opacity="0.34"/>
+<circle cx="685.9" cy="267.7" r="0.95" fill="#F0F2FA" opacity="0.50"/>
+<circle cx="506.0" cy="127.2" r="0.55" fill="#FFD98A" opacity="0.48" class="tw" style="animation-delay:3.3s"/>
+<circle cx="580.7" cy="362.3" r="0.95" fill="#F0F2FA" opacity="0.24"/>
+<circle cx="901.1" cy="44.1" r="1.25" fill="#F0F2FA" opacity="0.34"/>
+<circle cx="353.5" cy="301.6" r="0.75" fill="#22D3EE" opacity="0.64" class="tw" style="animation-delay:4.4s"/>
+<circle cx="679.1" cy="36.6" r="0.55" fill="#FFD98A" opacity="0.51"/>
+<circle cx="103.7" cy="121.5" r="0.95" fill="#FFD98A" opacity="0.32"/>
+<circle cx="34.7" cy="78.8" r="0.95" fill="#F0F2FA" opacity="0.47"/>
+<circle cx="702.4" cy="368.7" r="1.25" fill="#F0F2FA" opacity="0.52"/>
+<circle cx="98.6" cy="27.5" r="0.95" fill="#22D3EE" opacity="0.56"/>
+<circle cx="538.5" cy="107.2" r="1.25" fill="#F0F2FA" opacity="0.74"/>
+<circle cx="217.5" cy="275.6" r="0.55" fill="#F0F2FA" opacity="0.27"/>
+<circle cx="481.0" cy="375.6" r="1.25" fill="#F0F2FA" opacity="0.26"/>
+<circle cx="851.3" cy="297.5" r="0.75" fill="#F0F2FA" opacity="0.57"/>
+<circle cx="12.5" cy="227.0" r="1.25" fill="#F0F2FA" opacity="0.23" class="tw" style="animation-delay:3.0s"/>
+<circle cx="340.1" cy="211.9" r="0.95" fill="#FFD98A" opacity="0.48" class="tw" style="animation-delay:4.1s"/>
+<circle cx="364.6" cy="373.2" r="0.75" fill="#F0F2FA" opacity="0.20" class="tw" style="animation-delay:1.6s"/>
+<circle cx="10.2" cy="111.5" r="0.75" fill="#F0F2FA" opacity="0.36" class="tw" style="animation-delay:0.8s"/>
+<circle cx="270.6" cy="45.7" r="0.75" fill="#F0F2FA" opacity="0.41"/>
+<circle cx="410.8" cy="92.6" r="1.25" fill="#F0F2FA" opacity="0.49" class="tw" style="animation-delay:4.2s"/>
+<circle cx="390.9" cy="103.5" r="0.55" fill="#F0F2FA" opacity="0.67" class="tw" style="animation-delay:0.5s"/>
+<circle cx="538.6" cy="204.2" r="0.95" fill="#F0F2FA" opacity="0.68"/>
+<circle cx="601.3" cy="119.3" r="0.95" fill="#F0F2FA" opacity="0.33"/>
+<circle cx="481.1" cy="334.0" r="0.55" fill="#F0F2FA" opacity="0.62"/>
+<circle cx="235.7" cy="314.8" r="0.95" fill="#FFD98A" opacity="0.38"/>
+<circle cx="729.9" cy="179.6" r="1.25" fill="#F0F2FA" opacity="0.42"/>
+<circle cx="699.3" cy="278.0" r="0.95" fill="#FFD98A" opacity="0.24" class="tw" style="animation-delay:2.4s"/>
+<circle cx="421.0" cy="117.0" r="1.25" fill="#F0F2FA" opacity="0.53"/>
+<circle cx="120.8" cy="83.2" r="0.55" fill="#F0F2FA" opacity="0.54" class="tw" style="animation-delay:3.8s"/>
+<circle cx="721.7" cy="285.4" r="0.95" fill="#FFD98A" opacity="0.49" class="tw" style="animation-delay:5.4s"/>
+<circle cx="684.8" cy="323.6" r="0.75" fill="#F0F2FA" opacity="0.62"/>
+<circle cx="266.6" cy="75.6" r="0.95" fill="#F0F2FA" opacity="0.38"/>
+<circle cx="868.2" cy="224.4" r="0.75" fill="#22D3EE" opacity="0.34"/>
+<circle cx="190.5" cy="244.4" r="0.75" fill="#22D3EE" opacity="0.55" class="tw" style="animation-delay:4.9s"/>
+<circle cx="259.2" cy="336.3" r="1.25" fill="#F0F2FA" opacity="0.37"/>
+<circle cx="107.7" cy="131.4" r="0.95" fill="#F0F2FA" opacity="0.47" class="tw" style="animation-delay:2.5s"/>
+<circle cx="361.0" cy="205.7" r="0.55" fill="#F0F2FA" opacity="0.50"/>
+<circle cx="301.7" cy="339.3" r="0.75" fill="#F0F2FA" opacity="0.34" class="tw" style="animation-delay:3.1s"/>
+<circle cx="149.2" cy="111.8" r="0.75" fill="#22D3EE" opacity="0.26"/>
+<circle cx="106.1" cy="24.2" r="0.75" fill="#FFD98A" opacity="0.67"/>
+<circle cx="48.4" cy="112.8" r="0.95" fill="#22D3EE" opacity="0.46" class="tw" style="animation-delay:4.2s"/>
+<circle cx="220.2" cy="171.5" r="0.55" fill="#F0F2FA" opacity="0.47" class="tw" style="animation-delay:0.5s"/>
+<circle cx="196.1" cy="73.2" r="0.55" fill="#F0F2FA" opacity="0.51"/>
+<circle cx="648.3" cy="84.0" r="0.95" fill="#FFD98A" opacity="0.25"/>
+<circle cx="174.2" cy="370.6" r="0.95" fill="#F0F2FA" opacity="0.56"/>
+<circle cx="285.4" cy="306.5" r="1.25" fill="#F0F2FA" opacity="0.27"/>
+<circle cx="417.8" cy="271.9" r="0.55" fill="#FFD98A" opacity="0.22"/>
+<circle cx="216.4" cy="261.1" r="1.25" fill="#F0F2FA" opacity="0.65"/>
+<circle cx="400.3" cy="259.1" r="0.95" fill="#F0F2FA" opacity="0.58"/>
+<circle cx="32.6" cy="184.3" r="0.95" fill="#F0F2FA" opacity="0.26"/>
+<circle cx="106.8" cy="310.0" r="1.25" fill="#F0F2FA" opacity="0.59"/>
+<circle cx="644.0" cy="61.4" r="0.75" fill="#F0F2FA" opacity="0.67"/>
+<circle cx="858.0" cy="346.3" r="0.95" fill="#22D3EE" opacity="0.29"/>
+<circle cx="286.3" cy="48.4" r="0.75" fill="#F0F2FA" opacity="0.61" class="tw" style="animation-delay:2.6s"/>
+<circle cx="59.1" cy="222.6" r="0.95" fill="#F0F2FA" opacity="0.46"/>
+<circle cx="465.2" cy="321.3" r="0.95" fill="#F0F2FA" opacity="0.31" class="tw" style="animation-delay:3.2s"/>
+<circle cx="775.8" cy="355.2" r="1.25" fill="#22D3EE" opacity="0.27"/>
+<circle cx="335.4" cy="327.1" r="0.75" fill="#FFD98A" opacity="0.42"/>
+<circle cx="35.2" cy="49.0" r="0.75" fill="#F0F2FA" opacity="0.70"/>
+<circle cx="433.4" cy="83.9" r="0.95" fill="#FFD98A" opacity="0.50"/>
+<g class="sh" style="animation-duration:11.4s;animation-delay:1.3s"><g transform="translate(299.4 181.1) rotate(-30)"><rect x="0" y="-0.75" width="51.8" height="1.5" rx="0.75" fill="url(#meteor-grad)"/><circle cx="0" cy="0" r="1.4" fill="#FFFFFF"/></g></g>
+<g class="sh" style="animation-duration:11.1s;animation-delay:3.7s"><g transform="translate(601.9 123.0) rotate(-30)"><rect x="0" y="-0.75" width="44.2" height="1.5" rx="0.75" fill="url(#meteor-grad)"/><circle cx="0" cy="0" r="1.4" fill="#FFFFFF"/></g></g>
+<text x="36" y="38" class="mono" font-size="12" letter-spacing="1.2" fill="#22D3EE">ENGINEERING STACK // 6 OBSERVATORY MODULES</text>
+<rect x="36.0" y="54.0" width="272.0" height="152.0" rx="14.0" fill="#090A0F" fill-opacity="0.72" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/>
+<rect x="52" y="70" width="26" height="3" rx="1.5" fill="#22D3EE"/>
+<text x="86" y="75" class="mono" font-size="11" font-weight="700" letter-spacing="0.8" fill="#22D3EE">FRONTEND</text>
+<rect x="50" y="98" width="22" height="22" rx="6" fill="#000000" stroke="#22D3EE" stroke-opacity="0.6"/><text x="61" y="113" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">Rc</text><text x="78" y="113" class="sans" font-size="11.8" fill="#F0F2FA">React</text>
+<rect x="176" y="98" width="22" height="22" rx="6" fill="#000000" stroke="#22D3EE" stroke-opacity="0.6"/><text x="187" y="113" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">Nx</text><text x="204" y="113" class="sans" font-size="11.8" fill="#F0F2FA">Next.js</text>
+<rect x="50" y="132" width="22" height="22" rx="6" fill="#000000" stroke="#22D3EE" stroke-opacity="0.6"/><text x="61" y="147" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">Ts</text><text x="78" y="147" class="sans" font-size="11.8" fill="#F0F2FA">TypeScript</text>
+<rect x="176" y="132" width="22" height="22" rx="6" fill="#000000" stroke="#22D3EE" stroke-opacity="0.6"/><text x="187" y="147" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">Tw</text><text x="204" y="147" class="sans" font-size="11.8" fill="#F0F2FA">Tailwind CSS</text>
+<rect x="50" y="166" width="22" height="22" rx="6" fill="#000000" stroke="#22D3EE" stroke-opacity="0.6"/><text x="61" y="181" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">Fm</text><text x="78" y="181" class="sans" font-size="11.8" fill="#F0F2FA">Framer Motion</text>
+<rect x="176" y="166" width="22" height="22" rx="6" fill="#000000" stroke="#22D3EE" stroke-opacity="0.6"/><text x="187" y="181" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">Rn</text><text x="204" y="181" class="sans" font-size="11.8" fill="#F0F2FA">React Native</text>
+<rect x="324.0" y="54.0" width="272.0" height="152.0" rx="14.0" fill="#090A0F" fill-opacity="0.72" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/>
+<rect x="340" y="70" width="26" height="3" rx="1.5" fill="#8B6CFF"/>
+<text x="374" y="75" class="mono" font-size="11" font-weight="700" letter-spacing="0.8" fill="#8B6CFF">BACKEND</text>
+<rect x="338" y="98" width="22" height="22" rx="6" fill="#000000" stroke="#8B6CFF" stroke-opacity="0.6"/><text x="349" y="113" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#8B6CFF">Fa</text><text x="366" y="113" class="sans" font-size="11.8" fill="#F0F2FA">FastAPI</text>
+<rect x="464" y="98" width="22" height="22" rx="6" fill="#000000" stroke="#8B6CFF" stroke-opacity="0.6"/><text x="475" y="113" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#8B6CFF">Nd</text><text x="492" y="113" class="sans" font-size="11.8" fill="#F0F2FA">Node.js</text>
+<rect x="338" y="132" width="22" height="22" rx="6" fill="#000000" stroke="#8B6CFF" stroke-opacity="0.6"/><text x="349" y="147" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#8B6CFF">Ex</text><text x="366" y="147" class="sans" font-size="11.8" fill="#F0F2FA">Express.js</text>
+<rect x="464" y="132" width="22" height="22" rx="6" fill="#000000" stroke="#8B6CFF" stroke-opacity="0.6"/><text x="475" y="147" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#8B6CFF">Dj</text><text x="492" y="147" class="sans" font-size="11.8" fill="#F0F2FA">Django</text>
+<rect x="338" y="166" width="22" height="22" rx="6" fill="#000000" stroke="#8B6CFF" stroke-opacity="0.6"/><text x="349" y="181" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#8B6CFF">Py</text><text x="366" y="181" class="sans" font-size="11.8" fill="#F0F2FA">Python 3.12</text>
+<rect x="464" y="166" width="22" height="22" rx="6" fill="#000000" stroke="#8B6CFF" stroke-opacity="0.6"/><text x="475" y="181" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#8B6CFF">Ss</text><text x="492" y="181" class="sans" font-size="11.8" fill="#F0F2FA">REST &amp; SSE</text>
+<rect x="612.0" y="54.0" width="272.0" height="152.0" rx="14.0" fill="#090A0F" fill-opacity="0.72" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/>
+<rect x="628" y="70" width="26" height="3" rx="1.5" fill="#FFD98A"/>
+<text x="662" y="75" class="mono" font-size="11" font-weight="700" letter-spacing="0.8" fill="#FFD98A">AI &amp; MACHINE LEARNING</text>
+<rect x="626" y="98" width="22" height="22" rx="6" fill="#000000" stroke="#FFD98A" stroke-opacity="0.6"/><text x="637" y="113" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD98A">Xg</text><text x="654" y="113" class="sans" font-size="11.8" fill="#F0F2FA">XGBoost</text>
+<rect x="752" y="98" width="22" height="22" rx="6" fill="#000000" stroke="#FFD98A" stroke-opacity="0.6"/><text x="763" y="113" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD98A">Pt</text><text x="780" y="113" class="sans" font-size="11.8" fill="#F0F2FA">PyTorch</text>
+<rect x="626" y="132" width="22" height="22" rx="6" fill="#000000" stroke="#FFD98A" stroke-opacity="0.6"/><text x="637" y="147" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD98A">Lc</text><text x="654" y="147" class="sans" font-size="11.8" fill="#F0F2FA">LangChain</text>
+<rect x="752" y="132" width="22" height="22" rx="6" fill="#000000" stroke="#FFD98A" stroke-opacity="0.6"/><text x="763" y="147" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD98A">Lg</text><text x="780" y="147" class="sans" font-size="11.8" fill="#F0F2FA">LangGraph</text>
+<rect x="626" y="166" width="22" height="22" rx="6" fill="#000000" stroke="#FFD98A" stroke-opacity="0.6"/><text x="637" y="181" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD98A">Rg</text><text x="654" y="181" class="sans" font-size="11.8" fill="#F0F2FA">RAG Pipelines</text>
+<rect x="752" y="166" width="22" height="22" rx="6" fill="#000000" stroke="#FFD98A" stroke-opacity="0.6"/><text x="763" y="181" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD98A">Sh</text><text x="780" y="181" class="sans" font-size="11.8" fill="#F0F2FA">SHAP / Scikit</text>
+<rect x="36.0" y="222.0" width="272.0" height="152.0" rx="14.0" fill="#090A0F" fill-opacity="0.72" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/>
+<rect x="52" y="238" width="26" height="3" rx="1.5" fill="#6EE7B7"/>
+<text x="86" y="243" class="mono" font-size="11" font-weight="700" letter-spacing="0.8" fill="#6EE7B7">DATABASES</text>
+<rect x="50" y="266" width="22" height="22" rx="6" fill="#000000" stroke="#6EE7B7" stroke-opacity="0.6"/><text x="61" y="281" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">Pg</text><text x="78" y="281" class="sans" font-size="11.8" fill="#F0F2FA">PostgreSQL</text>
+<rect x="176" y="266" width="22" height="22" rx="6" fill="#000000" stroke="#6EE7B7" stroke-opacity="0.6"/><text x="187" y="281" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">Nn</text><text x="204" y="281" class="sans" font-size="11.8" fill="#F0F2FA">Neon Postgres</text>
+<rect x="50" y="300" width="22" height="22" rx="6" fill="#000000" stroke="#6EE7B7" stroke-opacity="0.6"/><text x="61" y="315" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">Pv</text><text x="78" y="315" class="sans" font-size="11.8" fill="#F0F2FA">pgvector</text>
+<rect x="176" y="300" width="22" height="22" rx="6" fill="#000000" stroke="#6EE7B7" stroke-opacity="0.6"/><text x="187" y="315" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">Sb</text><text x="204" y="315" class="sans" font-size="11.8" fill="#F0F2FA">Supabase</text>
+<rect x="50" y="334" width="22" height="22" rx="6" fill="#000000" stroke="#6EE7B7" stroke-opacity="0.6"/><text x="61" y="349" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">Dz</text><text x="78" y="349" class="sans" font-size="11.8" fill="#F0F2FA">Drizzle ORM</text>
+<rect x="176" y="334" width="22" height="22" rx="6" fill="#000000" stroke="#6EE7B7" stroke-opacity="0.6"/><text x="187" y="349" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">Aw</text><text x="204" y="349" class="sans" font-size="11.8" fill="#F0F2FA">Appwrite</text>
+<rect x="324.0" y="222.0" width="272.0" height="152.0" rx="14.0" fill="#090A0F" fill-opacity="0.72" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/>
+<rect x="340" y="238" width="26" height="3" rx="1.5" fill="#FF7A90"/>
+<text x="374" y="243" class="mono" font-size="11" font-weight="700" letter-spacing="0.8" fill="#FF7A90">INFRASTRUCTURE</text>
+<rect x="338" y="266" width="22" height="22" rx="6" fill="#000000" stroke="#FF7A90" stroke-opacity="0.6"/><text x="349" y="281" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FF7A90">Dk</text><text x="366" y="281" class="sans" font-size="11.8" fill="#F0F2FA">Docker</text>
+<rect x="464" y="266" width="22" height="22" rx="6" fill="#000000" stroke="#FF7A90" stroke-opacity="0.6"/><text x="475" y="281" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FF7A90">Ga</text><text x="492" y="281" class="sans" font-size="11.8" fill="#F0F2FA">GitHub Actions</text>
+<rect x="338" y="300" width="22" height="22" rx="6" fill="#000000" stroke="#FF7A90" stroke-opacity="0.6"/><text x="349" y="315" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FF7A90">Vc</text><text x="366" y="315" class="sans" font-size="11.8" fill="#F0F2FA">Vercel</text>
+<rect x="464" y="300" width="22" height="22" rx="6" fill="#000000" stroke="#FF7A90" stroke-opacity="0.6"/><text x="475" y="315" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FF7A90">Nx</text><text x="492" y="315" class="sans" font-size="11.8" fill="#F0F2FA">Nginx</text>
+<rect x="338" y="334" width="22" height="22" rx="6" fill="#000000" stroke="#FF7A90" stroke-opacity="0.6"/><text x="349" y="349" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FF7A90">Lx</text><text x="366" y="349" class="sans" font-size="11.8" fill="#F0F2FA">Linux</text>
+<rect x="612.0" y="222.0" width="272.0" height="152.0" rx="14.0" fill="#090A0F" fill-opacity="0.72" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/>
+<rect x="628" y="238" width="26" height="3" rx="1.5" fill="#22D3EE"/>
+<text x="662" y="243" class="mono" font-size="11" font-weight="700" letter-spacing="0.8" fill="#22D3EE">DEVELOPMENT TOOLS</text>
+<rect x="626" y="266" width="22" height="22" rx="6" fill="#000000" stroke="#22D3EE" stroke-opacity="0.6"/><text x="637" y="281" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">Gt</text><text x="654" y="281" class="sans" font-size="11.8" fill="#F0F2FA">Git &amp; GitHub</text>
+<rect x="752" y="266" width="22" height="22" rx="6" fill="#000000" stroke="#22D3EE" stroke-opacity="0.6"/><text x="763" y="281" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">Vt</text><text x="780" y="281" class="sans" font-size="11.8" fill="#F0F2FA">Vite</text>
+<rect x="626" y="300" width="22" height="22" rx="6" fill="#000000" stroke="#22D3EE" stroke-opacity="0.6"/><text x="637" y="315" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">Py</text><text x="654" y="315" class="sans" font-size="11.8" fill="#F0F2FA">Pytest</text>
+<rect x="752" y="300" width="22" height="22" rx="6" fill="#000000" stroke="#22D3EE" stroke-opacity="0.6"/><text x="763" y="315" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">Ww</text><text x="780" y="315" class="sans" font-size="11.8" fill="#F0F2FA">Web Workers</text>
+<rect x="626" y="334" width="22" height="22" rx="6" fill="#000000" stroke="#22D3EE" stroke-opacity="0.6"/><text x="637" y="349" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">Cl</text><text x="654" y="349" class="sans" font-size="11.8" fill="#F0F2FA">CLI Tooling</text>
+<rect x=".5" y=".5" width="919" height="387" rx="18" fill="none" stroke="#2A2E3D" stroke-opacity=".85"/>
+</svg>

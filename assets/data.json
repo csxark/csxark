@@ -1,0 +1,352 @@
+{
+  "user": "csxark",
+  "repos": 37,
+  "stars": 57,
+  "followers": 27,
+  "contribs": null,
+  "streak": null,
+  "contribs_source": "unavailable",
+  "top": [
+    {
+      "name": "CryptoViz",
+      "desc": "Client-side Next.js cryptography visualizer running in Web Workers.",
+      "desc_source": "verified_readme",
+      "lang": "TypeScript",
+      "stars": 21,
+      "forks": 96,
+      "homepage": "https://crypto-viz-liart.vercel.app"
+    },
+    {
+      "name": "Wealth-Vault",
+      "desc": "Financial wellness platform for spending insights, goals & analytics.",
+      "desc_source": "verified_readme",
+      "lang": "JavaScript",
+      "stars": 11,
+      "forks": 32,
+      "homepage": ""
+    },
+    {
+      "name": "CyberGauntlet",
+      "desc": "Lightweight CTF platform focused on interactive cipher challenges.",
+      "desc_source": "verified_readme",
+      "lang": "TypeScript",
+      "stars": 3,
+      "forks": 12,
+      "homepage": "https://cyber-gauntlt.vercel.app/"
+    },
+    {
+      "name": "Dosha-Predictor",
+      "desc": "AI Ayurvedic Dosha predictor built with XGBoost, FastAPI, and React.",
+      "desc_source": "verified_readme",
+      "lang": "TypeScript",
+      "stars": 2,
+      "forks": 1,
+      "homepage": "https://doshapredictor.vercel.app"
+    },
+    {
+      "name": "AlgoViz",
+      "desc": "Interactive DSA visualizer with step-by-step algorithm playback.",
+      "desc_source": "verified_readme",
+      "lang": "TypeScript",
+      "stars": 2,
+      "forks": 0,
+      "homepage": "https://algo-viz-nine.vercel.app"
+    },
+    {
+      "name": "Finlo",
+      "desc": "An Expense Tracker",
+      "desc_source": "github",
+      "lang": "TypeScript",
+      "stars": 2,
+      "forks": 0,
+      "homepage": "https://finlo-theta.vercel.app"
+    }
+  ],
+  "repo_index": {
+    "CryptoViz": {
+      "name": "CryptoViz",
+      "stars": 21,
+      "forks": 96,
+      "lang": "TypeScript",
+      "homepage": "https://crypto-viz-liart.vercel.app"
+    },
+    "Wealth-Vault": {
+      "name": "Wealth-Vault",
+      "stars": 11,
+      "forks": 32,
+      "lang": "JavaScript",
+      "homepage": ""
+    },
+    "CyberGauntlet": {
+      "name": "CyberGauntlet",
+      "stars": 3,
+      "forks": 12,
+      "lang": "TypeScript",
+      "homepage": "https://cyber-gauntlt.vercel.app/"
+    },
+    "Dosha-Predictor": {
+      "name": "Dosha-Predictor",
+      "stars": 2,
+      "forks": 1,
+      "lang": "TypeScript",
+      "homepage": "https://doshapredictor.vercel.app"
+    },
+    "AlgoViz": {
+      "name": "AlgoViz",
+      "stars": 2,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": "https://algo-viz-nine.vercel.app"
+    },
+    "Finlo": {
+      "name": "Finlo",
+      "stars": 2,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": "https://finlo-theta.vercel.app"
+    },
+    "Portfolio": {
+      "name": "Portfolio",
+      "stars": 2,
+      "forks": 0,
+      "lang": "CSS",
+      "homepage": "https://csxark.github.io/Portfolio/"
+    },
+    "HopeFlow": {
+      "name": "HopeFlow",
+      "stars": 2,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": "https://hope-flow.vercel.app"
+    },
+    "jeevmitr": {
+      "name": "jeevmitr",
+      "stars": 2,
+      "forks": 0,
+      "lang": "HTML",
+      "homepage": "https://jeevmitr.vercel.app"
+    },
+    "csxark": {
+      "name": "csxark",
+      "stars": 1,
+      "forks": 0,
+      "lang": "Python",
+      "homepage": ""
+    },
+    "VedicWell": {
+      "name": "VedicWell",
+      "stars": 1,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": "https://pbl-project-umber.vercel.app"
+    },
+    "Portfolio_New": {
+      "name": "Portfolio_New",
+      "stars": 1,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": "https://portfolio-csxark.vercel.app"
+    },
+    "SMAQMS": {
+      "name": "SMAQMS",
+      "stars": 1,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": "https://smaqms.vercel.app"
+    },
+    "Next_Word_Predictor_Model": {
+      "name": "Next_Word_Predictor_Model",
+      "stars": 1,
+      "forks": 0,
+      "lang": "Python",
+      "homepage": ""
+    },
+    "Ai-vs-Fake": {
+      "name": "Ai-vs-Fake",
+      "stars": 1,
+      "forks": 1,
+      "lang": "TypeScript",
+      "homepage": "https://ai-vs-fake.vercel.app"
+    },
+    "KBC": {
+      "name": "KBC",
+      "stars": 1,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": "https://kbc-topaz.vercel.app"
+    },
+    "BrainStorm": {
+      "name": "BrainStorm",
+      "stars": 1,
+      "forks": 1,
+      "lang": "JavaScript",
+      "homepage": "https://brainstorm-sigma-one.vercel.app"
+    },
+    "IndieBazaar": {
+      "name": "IndieBazaar",
+      "stars": 1,
+      "forks": 0,
+      "lang": "JavaScript",
+      "homepage": "https://indie-bazaar-sand.vercel.app"
+    },
+    "The-Cooking-Community": {
+      "name": "The-Cooking-Community",
+      "stars": 1,
+      "forks": 0,
+      "lang": "HTML",
+      "homepage": ""
+    },
+    "DevBlocks": {
+      "name": "DevBlocks",
+      "stars": 0,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": ""
+    },
+    "Maze-Solver-": {
+      "name": "Maze-Solver-",
+      "stars": 0,
+      "forks": 0,
+      "lang": "Python",
+      "homepage": ""
+    },
+    "Strategic-Decision-Making-in-Cloud-Resource-Allocation": {
+      "name": "Strategic-Decision-Making-in-Cloud-Resource-Allocation",
+      "stars": 0,
+      "forks": 0,
+      "lang": "Python",
+      "homepage": ""
+    },
+    "RAG_Pilot": {
+      "name": "RAG_Pilot",
+      "stars": 0,
+      "forks": 0,
+      "lang": "Python",
+      "homepage": ""
+    },
+    "CyberDetectionAI": {
+      "name": "CyberDetectionAI",
+      "stars": 0,
+      "forks": 0,
+      "lang": "Python",
+      "homepage": ""
+    },
+    "IIC_3.0": {
+      "name": "IIC_3.0",
+      "stars": 0,
+      "forks": 3,
+      "lang": "TypeScript",
+      "homepage": "https://iic-3-0.vercel.app"
+    },
+    "NovaGraph": {
+      "name": "NovaGraph",
+      "stars": 0,
+      "forks": 0,
+      "lang": "Python",
+      "homepage": ""
+    },
+    "React-Js-Mini-Projects": {
+      "name": "React-Js-Mini-Projects",
+      "stars": 0,
+      "forks": 0,
+      "lang": "JavaScript",
+      "homepage": ""
+    },
+    "Goal-System": {
+      "name": "Goal-System",
+      "stars": 0,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": "https://goal-system-five.vercel.app"
+    },
+    "DSA_Cpp": {
+      "name": "DSA_Cpp",
+      "stars": 0,
+      "forks": 0,
+      "lang": "C++",
+      "homepage": ""
+    },
+    "LearnIT_conference": {
+      "name": "LearnIT_conference",
+      "stars": 0,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": ""
+    },
+    "PBL_Project_PPT": {
+      "name": "PBL_Project_PPT",
+      "stars": 0,
+      "forks": 0,
+      "lang": "HTML",
+      "homepage": "https://pbl-project-ppt-ten.vercel.app"
+    },
+    "WEB-DEV-Mini-Projects": {
+      "name": "WEB-DEV-Mini-Projects",
+      "stars": 0,
+      "forks": 0,
+      "lang": "CSS",
+      "homepage": ""
+    },
+    "Python-Adv": {
+      "name": "Python-Adv",
+      "stars": 0,
+      "forks": 0,
+      "lang": "Jupyter Notebook",
+      "homepage": ""
+    },
+    "Nebula-Nexus": {
+      "name": "Nebula-Nexus",
+      "stars": 0,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": ""
+    },
+    "LearnIT": {
+      "name": "LearnIT",
+      "stars": 0,
+      "forks": 0,
+      "lang": "",
+      "homepage": "https://learn-it-six.vercel.app"
+    }
+  },
+  "langs": [
+    [
+      "TypeScript",
+      47.06,
+      "#3178C6"
+    ],
+    [
+      "Python",
+      20.59,
+      "#3572A5"
+    ],
+    [
+      "JavaScript",
+      11.76,
+      "#F1E05A"
+    ],
+    [
+      "HTML",
+      8.82,
+      "#E34C26"
+    ],
+    [
+      "CSS",
+      5.88,
+      "#7B5EC4"
+    ],
+    [
+      "C++",
+      2.94,
+      "#F34B7D"
+    ],
+    [
+      "Jupyter Notebook",
+      2.94,
+      "#DA5B0B"
+    ]
+  ],
+  "lang_basis": "repos",
+  "data_source": "rest",
+  "fetched_at": "2026-12-10T09:56:15Z"
+}
