@@ -54,6 +54,8 @@
   <a href="mailto:arktandoncs@gmail.com"><img src="assets/contact/pill-email.svg?v=d4b43d35" alt="Email — arktandoncs@gmail.com" height="48"></a>
 </p>
 
+![Profile Views](https://komarev.com/ghpvc/?username=csxark&style=flat-square&color=22d3ee&label=PROFILE+VIEWS)
+
 <p align="center">
   <em>Exploring the edge where clean interfaces, resilient backends, and curious intelligence meet — one commit at a time.</em>
 </p>
