@@ -1,0 +1,48 @@
+{
+  "computed_streak": 79,
+  "data": {
+    "user": {
+      "createdAt": "2024-04-06T15:03:11Z",
+      "followers": { "totalCount": 27 },
+      "allRepos": { "totalCount": 37 },
+      "repositories": {
+        "pageInfo": { "hasNextPage": false, "endCursor": null },
+        "nodes": [
+          {
+            "name": "CryptoViz",
+            "description": null,
+            "homepageUrl": "https://crypto-viz-liart.vercel.app",
+            "stargazerCount": 21,
+            "forkCount": 96,
+            "pushedAt": "2026-12-01T10:00:00Z",
+            "primaryLanguage": { "name": "TypeScript" },
+            "languages": {
+              "edges": [
+                { "size": 900000, "node": { "name": "TypeScript", "color": "#3178c6" } },
+                { "size": 100000, "node": { "name": "CSS", "color": "#563d7c" } }
+              ]
+            }
+          },
+          {
+            "name": "VedicWell",
+            "description": null,
+            "homepageUrl": "",
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "pushedAt": "2026-11-28T10:00:00Z",
+            "primaryLanguage": { "name": "Python" },
+            "languages": {
+              "edges": [
+                { "size": 500000, "node": { "name": "Python", "color": "#3572A5" } },
+                { "size": 500000, "node": { "name": "TypeScript", "color": "#3178c6" } }
+              ]
+            }
+          }
+        ]
+      },
+      "contributionsCollection": {
+        "contributionCalendar": { "totalContributions": 3216 }
+      }
+    }
+  }
+}

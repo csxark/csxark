@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 106" width="920" height="106" role="img" aria-label="Rank 2: Wealth-Vault — 11 stars">
+<defs>
+<radialGradient id="neb-violet" cx="10%" cy="4%" r="60%"><stop offset="0" stop-color="#8B6CFF" stop-opacity=".10"/><stop offset="1" stop-color="#8B6CFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb-cyan" cx="94%" cy="96%" r="55%"><stop offset="0" stop-color="#22D3EE" stop-opacity=".08"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb-gold" cx="70%" cy="38%" r="42%"><stop offset="0" stop-color="#FFD98A" stop-opacity=".06"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun-core"><stop offset="0" stop-color="#FFF7DC"/><stop offset=".38" stop-color="#FFD98A"/><stop offset=".78" stop-color="#FF7A90" stop-opacity=".42"/><stop offset="1" stop-color="#FF7A90" stop-opacity="0"/></radialGradient>
+<linearGradient id="meteor-grad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="35%" stop-color="#22D3EE" stop-opacity=".55"/><stop offset="100%" stop-color="#000000" stop-opacity="0"/></linearGradient>
+<radialGradient id="star-orb-2" cx=".34" cy=".28" r=".8"><stop offset="0" stop-color="#FFF7DC"/><stop offset=".45" stop-color="#8B6CFF"/><stop offset="1" stop-color="#050508"/></radialGradient>
+<style>
+.tw{animation:tw 5.5s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.22}50%{opacity:.95}}@keyframes shoot{0%{opacity:0;transform:translate(0,0)}3%{opacity:.9}14%{opacity:0;transform:translate(-150px,86px)}100%{opacity:0;transform:translate(-150px,86px)}}.sh{opacity:0;animation:shoot 9s ease-out infinite}@media (prefers-reduced-motion:reduce){.tw,.sh{animation:none}}.sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+</style>
+</defs>
+<rect width="920" height="106" rx="18" fill="#000000"/>
+<rect width="920" height="106" rx="18" fill="url(#neb-violet)"/>
+<rect width="920" height="106" rx="18" fill="url(#neb-cyan)"/>
+<rect width="920" height="106" rx="18" fill="url(#neb-gold)"/>
+<circle cx="143.4" cy="63.0" r="0.75" fill="#FFD98A" opacity="0.50" class="tw" style="animation-delay:1.6s"/>
+<circle cx="396.2" cy="60.0" r="0.75" fill="#22D3EE" opacity="0.60"/>
+<circle cx="469.1" cy="17.3" r="0.55" fill="#FFD98A" opacity="0.58"/>
+<circle cx="818.5" cy="82.0" r="0.75" fill="#22D3EE" opacity="0.47"/>
+<circle cx="613.3" cy="31.2" r="0.55" fill="#22D3EE" opacity="0.66"/>
+<circle cx="468.9" cy="74.3" r="1.25" fill="#F0F2FA" opacity="0.66"/>
+<circle cx="160.3" cy="27.8" r="0.75" fill="#22D3EE" opacity="0.55" class="tw" style="animation-delay:3.4s"/>
+<circle cx="878.2" cy="76.0" r="0.95" fill="#22D3EE" opacity="0.65"/>
+<circle cx="492.8" cy="85.1" r="0.75" fill="#F0F2FA" opacity="0.41"/>
+<circle cx="833.5" cy="63.6" r="0.95" fill="#22D3EE" opacity="0.49" class="tw" style="animation-delay:2.6s"/>
+<circle cx="797.5" cy="36.4" r="1.25" fill="#22D3EE" opacity="0.60"/>
+<circle cx="856.1" cy="28.3" r="1.25" fill="#F0F2FA" opacity="0.31" class="tw" style="animation-delay:2.3s"/>
+<circle cx="138.6" cy="51.3" r="0.75" fill="#F0F2FA" opacity="0.21"/>
+<circle cx="145.2" cy="20.2" r="0.75" fill="#F0F2FA" opacity="0.20"/>
+<circle cx="665.5" cy="45.6" r="0.75" fill="#F0F2FA" opacity="0.44"/>
+<circle cx="621.8" cy="11.9" r="0.75" fill="#22D3EE" opacity="0.64"/>
+<circle cx="196.4" cy="73.6" r="0.95" fill="#F0F2FA" opacity="0.25"/>
+<circle cx="653.2" cy="67.6" r="1.25" fill="#F0F2FA" opacity="0.28" class="tw" style="animation-delay:1.2s"/>
+<circle cx="594.2" cy="70.4" r="0.75" fill="#F0F2FA" opacity="0.59"/>
+<circle cx="437.3" cy="82.0" r="0.95" fill="#F0F2FA" opacity="0.58"/>
+<circle cx="790.2" cy="15.2" r="0.75" fill="#F0F2FA" opacity="0.57" class="tw" style="animation-delay:3.9s"/>
+<circle cx="372.6" cy="73.7" r="0.55" fill="#F0F2FA" opacity="0.73"/>
+<rect x="14.0" y="10.0" width="892.0" height="86.0" rx="14.0" fill="#090A0F" fill-opacity="0.72" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/>
+<rect x="14" y="24" width="4" height="58" rx="2" fill="#8B6CFF"/>
+<circle cx="48" cy="53" r="18" fill="none" stroke="#8B6CFF" stroke-opacity="0.32" stroke-dasharray="2 3"/><circle cx="48" cy="53" r="13.5" fill="#000000" stroke="#8B6CFF" stroke-opacity="0.7" stroke-width="1.1"/><text x="48" y="57.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#8B6CFF">02</text>
+<circle cx="100" cy="53" r="28.0" fill="#8B6CFF" opacity="0.14"/>
+<circle cx="100" cy="53" r="14.7" fill="url(#star-orb-2)"/>
+<path d="M100.0 36.2 Q100.0 53.0 116.8 53.0 Q100.0 53.0 100.0 69.8 Q100.0 53.0 83.2 53.0 Q100.0 53.0 100.0 36.2Z" fill="#FFD98A" opacity="0.45"/>
+<text x="142" y="39" class="serif" font-size="22" font-weight="700" fill="#F0F2FA">Wealth-Vault</text>
+<text x="142" y="60" class="sans" font-size="13" fill="#969DB8">Financial wellness platform for spending insights, goals &amp; analytics.</text>
+<rect x="142.0" y="70" width="100" height="19" rx="9.5" fill="#000000" stroke="#F1E05A" stroke-opacity="0.48"/><circle cx="153.0" cy="79.5" r="4" fill="#F1E05A"/><text x="163.0" y="83" class="mono" font-size="10.5" fill="#F0F2FA">JavaScript</text>
+<rect x="250.0" y="70" width="74" height="19" rx="9.5" fill="#000000" stroke="#2A2E3D" stroke-opacity="0.75"/><text x="287.0" y="83" text-anchor="middle" class="mono" font-size="10.5" fill="#969DB8">32 forks</text>
+<text x="602" y="39" class="mono" font-size="9.5" letter-spacing="0.9" fill="#969DB8">LUMINOSITY INDEX</text>
+<rect x="602" y="49" width="13" height="10" rx="2.5" fill="#FFD98A" opacity="0.95"/>
+<rect x="619" y="49" width="13" height="10" rx="2.5" fill="#FFD98A" opacity="0.95"/>
+<rect x="636" y="49" width="13" height="10" rx="2.5" fill="#FFD98A" opacity="0.95"/>
+<rect x="653" y="49" width="13" height="10" rx="2.5" fill="#FFD98A" opacity="0.95"/>
+<rect x="670" y="49" width="13" height="10" rx="2.5" fill="#FFD98A" opacity="0.95"/>
+<rect x="687" y="49" width="13" height="10" rx="2.5" fill="#1D202B" opacity="0.55"/>
+<rect x="704" y="49" width="13" height="10" rx="2.5" fill="#1D202B" opacity="0.55"/>
+<rect x="721" y="49" width="13" height="10" rx="2.5" fill="#1D202B" opacity="0.55"/>
+<rect x="738" y="49" width="13" height="10" rx="2.5" fill="#1D202B" opacity="0.55"/>
+<rect x="755" y="49" width="13" height="10" rx="2.5" fill="#1D202B" opacity="0.55"/>
+<text x="602" y="81" class="mono" font-size="10" fill="#8B6CFF" opacity="0.9">OPEN REPOSITORY ↗</text>
+<line x1="792" y1="26" x2="792" y2="80" stroke="#1D202B" stroke-width="1"/>
+<text x="884" y="54" text-anchor="end" class="serif" font-size="31" font-weight="700" fill="#FFD98A">11</text><text x="884" y="73" text-anchor="end" class="mono" font-size="10" letter-spacing="0.9" fill="#969DB8">STARS</text>
+<rect x=".5" y=".5" width="919" height="105" rx="18" fill="none" stroke="#2A2E3D" stroke-opacity=".85"/>
+</svg>

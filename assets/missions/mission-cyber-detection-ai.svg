@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 156" width="920" height="156" role="img" aria-label="Mission 2: Cyber Detection AI — SentinelAI: safety-first agentic AI platform for defensive security investigations.">
+<defs>
+<radialGradient id="neb-violet" cx="10%" cy="4%" r="60%"><stop offset="0" stop-color="#8B6CFF" stop-opacity=".10"/><stop offset="1" stop-color="#8B6CFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb-cyan" cx="94%" cy="96%" r="55%"><stop offset="0" stop-color="#22D3EE" stop-opacity=".08"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb-gold" cx="70%" cy="38%" r="42%"><stop offset="0" stop-color="#FFD98A" stop-opacity=".06"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun-core"><stop offset="0" stop-color="#FFF7DC"/><stop offset=".38" stop-color="#FFD98A"/><stop offset=".78" stop-color="#FF7A90" stop-opacity=".42"/><stop offset="1" stop-color="#FF7A90" stop-opacity="0"/></radialGradient>
+<linearGradient id="meteor-grad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="35%" stop-color="#22D3EE" stop-opacity=".55"/><stop offset="100%" stop-color="#000000" stop-opacity="0"/></linearGradient>
+<style>
+.tw{animation:tw 5.5s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.22}50%{opacity:.95}}@keyframes shoot{0%{opacity:0;transform:translate(0,0)}3%{opacity:.9}14%{opacity:0;transform:translate(-150px,86px)}100%{opacity:0;transform:translate(-150px,86px)}}.sh{opacity:0;animation:shoot 9s ease-out infinite}@media (prefers-reduced-motion:reduce){.tw,.sh{animation:none}}.sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+</style>
+</defs>
+<rect width="920" height="156" rx="18" fill="#000000"/>
+<rect width="920" height="156" rx="18" fill="url(#neb-violet)"/>
+<rect width="920" height="156" rx="18" fill="url(#neb-cyan)"/>
+<rect width="920" height="156" rx="18" fill="url(#neb-gold)"/>
+<circle cx="697.5" cy="97.7" r="1.25" fill="#F0F2FA" opacity="0.68"/>
+<circle cx="882.4" cy="68.2" r="1.25" fill="#FFD98A" opacity="0.22"/>
+<circle cx="223.7" cy="95.6" r="0.75" fill="#F0F2FA" opacity="0.68"/>
+<circle cx="393.1" cy="111.4" r="0.55" fill="#F0F2FA" opacity="0.49"/>
+<circle cx="796.5" cy="77.0" r="0.55" fill="#F0F2FA" opacity="0.71"/>
+<circle cx="703.6" cy="15.3" r="0.95" fill="#F0F2FA" opacity="0.21"/>
+<circle cx="122.3" cy="27.3" r="0.75" fill="#F0F2FA" opacity="0.58"/>
+<circle cx="224.0" cy="131.7" r="0.95" fill="#F0F2FA" opacity="0.31"/>
+<circle cx="424.0" cy="114.2" r="0.95" fill="#FFD98A" opacity="0.62" class="tw" style="animation-delay:2.1s"/>
+<circle cx="479.0" cy="87.9" r="0.95" fill="#F0F2FA" opacity="0.43"/>
+<circle cx="324.0" cy="56.9" r="0.75" fill="#F0F2FA" opacity="0.52" class="tw" style="animation-delay:3.7s"/>
+<circle cx="463.9" cy="87.5" r="0.95" fill="#F0F2FA" opacity="0.26" class="tw" style="animation-delay:3.3s"/>
+<circle cx="459.5" cy="106.7" r="0.75" fill="#FFD98A" opacity="0.51"/>
+<circle cx="405.7" cy="129.3" r="0.75" fill="#22D3EE" opacity="0.39"/>
+<circle cx="553.7" cy="13.6" r="0.55" fill="#F0F2FA" opacity="0.30"/>
+<circle cx="803.9" cy="119.5" r="0.55" fill="#F0F2FA" opacity="0.47"/>
+<circle cx="480.2" cy="101.8" r="0.55" fill="#22D3EE" opacity="0.31"/>
+<circle cx="846.4" cy="44.6" r="1.25" fill="#F0F2FA" opacity="0.47"/>
+<circle cx="879.4" cy="138.0" r="0.75" fill="#22D3EE" opacity="0.24"/>
+<circle cx="720.3" cy="21.3" r="0.75" fill="#22D3EE" opacity="0.21"/>
+<circle cx="64.1" cy="52.6" r="1.25" fill="#22D3EE" opacity="0.69"/>
+<circle cx="448.8" cy="60.5" r="0.75" fill="#F0F2FA" opacity="0.34"/>
+<circle cx="493.6" cy="115.3" r="1.25" fill="#FFD98A" opacity="0.47"/>
+<circle cx="236.2" cy="140.8" r="0.95" fill="#FFD98A" opacity="0.56"/>
+<rect x="14.0" y="10.0" width="892.0" height="136.0" rx="14.0" fill="#090A0F" fill-opacity="0.68" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/>
+<rect x="14" y="24" width="4" height="108" rx="2" fill="#22D3EE"/>
+<text x="36" y="38" class="mono" font-size="11" letter-spacing="1.1" fill="#22D3EE">MISSION 02 // CyberDetectionAI</text>
+<text x="36" y="65" class="serif" font-size="24" font-weight="700" fill="#F0F2FA">Cyber Detection AI</text>
+<text x="884" y="38" text-anchor="end" class="mono" font-size="11.5" fill="#FFD98A">0★</text>
+<rect x="780.0" y="46.0" width="104.0" height="22.0" rx="11.0" fill="#090A0F" fill-opacity="0.75" stroke="#22D3EE" stroke-opacity="0.60" stroke-width="1"/>
+<text x="832.0" y="61" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">OPEN SOURCE</text>
+<text x="36" y="90" class="sans" font-size="13" fill="#F0F2FA"><tspan class="mono" font-size="11" fill="#969DB8">SYSTEM: </tspan>SentinelAI: safety-first agentic AI platform for defensive security investigations.</text>
+<text x="36" y="109" class="sans" font-size="12.5" fill="#969DB8"><tspan class="mono" font-size="11" fill="#969DB8">IMPACT: </tspan>Enforces strict policy boundaries for log correlation, triage, and remediation.</text>
+<rect x="36" y="119" width="99" height="19" rx="9.5" fill="#000000" stroke="#22D3EE" stroke-opacity="0.45"/><text x="85.5" y="132" text-anchor="middle" class="mono" font-size="10" fill="#F0F2FA">Python 3.12</text>
+<rect x="143" y="119" width="70" height="19" rx="9.5" fill="#000000" stroke="#22D3EE" stroke-opacity="0.45"/><text x="178.0" y="132" text-anchor="middle" class="mono" font-size="10" fill="#F0F2FA">FastAPI</text>
+<rect x="221" y="119" width="77" height="19" rx="9.5" fill="#000000" stroke="#22D3EE" stroke-opacity="0.45"/><text x="259.5" y="132" text-anchor="middle" class="mono" font-size="10" fill="#F0F2FA">React 19</text>
+<rect x="306" y="119" width="92" height="19" rx="9.5" fill="#000000" stroke="#22D3EE" stroke-opacity="0.45"/><text x="352.0" y="132" text-anchor="middle" class="mono" font-size="10" fill="#F0F2FA">TypeScript</text>
+<rect x="406" y="119" width="92" height="19" rx="9.5" fill="#000000" stroke="#22D3EE" stroke-opacity="0.45"/><text x="452.0" y="132" text-anchor="middle" class="mono" font-size="10" fill="#F0F2FA">Mistral AI</text>
+<rect x=".5" y=".5" width="919" height="155" rx="18" fill="none" stroke="#2A2E3D" stroke-opacity=".85"/>
+</svg>

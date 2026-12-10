@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 404" width="920" height="404" role="img" aria-label="Experience and Education — verified engineering roles and B.Tech CSE at Manipal University Jaipur">
+<defs>
+<radialGradient id="neb-violet" cx="10%" cy="4%" r="60%"><stop offset="0" stop-color="#8B6CFF" stop-opacity=".10"/><stop offset="1" stop-color="#8B6CFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb-cyan" cx="94%" cy="96%" r="55%"><stop offset="0" stop-color="#22D3EE" stop-opacity=".08"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb-gold" cx="70%" cy="38%" r="42%"><stop offset="0" stop-color="#FFD98A" stop-opacity=".06"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun-core"><stop offset="0" stop-color="#FFF7DC"/><stop offset=".38" stop-color="#FFD98A"/><stop offset=".78" stop-color="#FF7A90" stop-opacity=".42"/><stop offset="1" stop-color="#FF7A90" stop-opacity="0"/></radialGradient>
+<linearGradient id="meteor-grad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="35%" stop-color="#22D3EE" stop-opacity=".55"/><stop offset="100%" stop-color="#000000" stop-opacity="0"/></linearGradient>
+<style>
+.tw{animation:tw 5.5s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.22}50%{opacity:.95}}@keyframes shoot{0%{opacity:0;transform:translate(0,0)}3%{opacity:.9}14%{opacity:0;transform:translate(-150px,86px)}100%{opacity:0;transform:translate(-150px,86px)}}.sh{opacity:0;animation:shoot 9s ease-out infinite}@media (prefers-reduced-motion:reduce){.tw,.sh{animation:none}}.sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+</style>
+</defs>
+<rect width="920" height="404" rx="18" fill="#000000"/>
+<rect width="920" height="404" rx="18" fill="url(#neb-violet)"/>
+<rect width="920" height="404" rx="18" fill="url(#neb-cyan)"/>
+<rect width="920" height="404" rx="18" fill="url(#neb-gold)"/>
+<circle cx="73.7" cy="176.9" r="0.75" fill="#F0F2FA" opacity="0.63" class="tw" style="animation-delay:4.7s"/>
+<circle cx="514.4" cy="295.8" r="1.25" fill="#FFD98A" opacity="0.30" class="tw" style="animation-delay:4.3s"/>
+<circle cx="72.5" cy="149.5" r="0.75" fill="#22D3EE" opacity="0.42"/>
+<circle cx="37.9" cy="53.1" r="1.25" fill="#F0F2FA" opacity="0.74" class="tw" style="animation-delay:0.1s"/>
+<circle cx="195.6" cy="189.7" r="0.75" fill="#FFD98A" opacity="0.57"/>
+<circle cx="285.7" cy="121.8" r="0.75" fill="#F0F2FA" opacity="0.62"/>
+<circle cx="798.8" cy="314.8" r="1.25" fill="#F0F2FA" opacity="0.24"/>
+<circle cx="25.5" cy="55.3" r="1.25" fill="#F0F2FA" opacity="0.53"/>
+<circle cx="514.7" cy="48.2" r="1.25" fill="#F0F2FA" opacity="0.37"/>
+<circle cx="805.4" cy="286.1" r="0.75" fill="#F0F2FA" opacity="0.30"/>
+<circle cx="751.2" cy="118.6" r="0.95" fill="#22D3EE" opacity="0.52"/>
+<circle cx="558.2" cy="253.0" r="0.95" fill="#F0F2FA" opacity="0.38"/>
+<circle cx="743.1" cy="150.8" r="0.55" fill="#F0F2FA" opacity="0.21" class="tw" style="animation-delay:0.8s"/>
+<circle cx="616.6" cy="277.6" r="0.75" fill="#F0F2FA" opacity="0.62"/>
+<circle cx="100.0" cy="48.2" r="1.25" fill="#FFD98A" opacity="0.70" class="tw" style="animation-delay:5.3s"/>
+<circle cx="707.8" cy="199.2" r="0.55" fill="#FFD98A" opacity="0.30"/>
+<circle cx="204.3" cy="48.0" r="0.95" fill="#F0F2FA" opacity="0.44" class="tw" style="animation-delay:0.4s"/>
+<circle cx="686.8" cy="74.6" r="0.75" fill="#F0F2FA" opacity="0.57"/>
+<circle cx="867.4" cy="309.2" r="0.55" fill="#F0F2FA" opacity="0.52"/>
+<circle cx="156.7" cy="367.1" r="0.95" fill="#FFD98A" opacity="0.61"/>
+<circle cx="685.9" cy="275.8" r="0.55" fill="#F0F2FA" opacity="0.37"/>
+<circle cx="262.6" cy="18.0" r="0.55" fill="#22D3EE" opacity="0.42"/>
+<circle cx="336.7" cy="333.4" r="0.55" fill="#F0F2FA" opacity="0.31"/>
+<circle cx="706.6" cy="380.6" r="0.95" fill="#FFD98A" opacity="0.40" class="tw" style="animation-delay:2.9s"/>
+<circle cx="204.1" cy="300.8" r="1.25" fill="#F0F2FA" opacity="0.27"/>
+<circle cx="657.0" cy="302.8" r="0.75" fill="#FFD98A" opacity="0.51"/>
+<circle cx="603.2" cy="74.3" r="0.95" fill="#F0F2FA" opacity="0.28" class="tw" style="animation-delay:5.3s"/>
+<circle cx="695.0" cy="379.5" r="1.25" fill="#FFD98A" opacity="0.74"/>
+<circle cx="901.9" cy="375.7" r="1.25" fill="#FFD98A" opacity="0.73"/>
+<circle cx="747.3" cy="282.0" r="1.25" fill="#FFD98A" opacity="0.61" class="tw" style="animation-delay:1.2s"/>
+<circle cx="461.9" cy="233.0" r="0.55" fill="#F0F2FA" opacity="0.56" class="tw" style="animation-delay:1.7s"/>
+<circle cx="807.4" cy="108.6" r="0.75" fill="#F0F2FA" opacity="0.44"/>
+<circle cx="83.2" cy="300.8" r="0.95" fill="#F0F2FA" opacity="0.46" class="tw" style="animation-delay:5.2s"/>
+<circle cx="107.9" cy="25.0" r="0.95" fill="#22D3EE" opacity="0.62"/>
+<circle cx="693.3" cy="285.6" r="0.95" fill="#FFD98A" opacity="0.21"/>
+<circle cx="302.1" cy="116.8" r="0.75" fill="#22D3EE" opacity="0.39" class="tw" style="animation-delay:1.7s"/>
+<circle cx="751.2" cy="140.1" r="1.25" fill="#F0F2FA" opacity="0.61"/>
+<circle cx="549.2" cy="204.9" r="0.75" fill="#F0F2FA" opacity="0.22"/>
+<circle cx="851.1" cy="339.5" r="0.75" fill="#F0F2FA" opacity="0.27"/>
+<circle cx="520.3" cy="90.1" r="0.95" fill="#FFD98A" opacity="0.47"/>
+<circle cx="145.4" cy="255.1" r="1.25" fill="#F0F2FA" opacity="0.27"/>
+<circle cx="289.0" cy="178.7" r="0.95" fill="#F0F2FA" opacity="0.54"/>
+<circle cx="162.6" cy="88.0" r="1.25" fill="#FFD98A" opacity="0.28"/>
+<circle cx="100.6" cy="184.6" r="0.75" fill="#F0F2FA" opacity="0.57"/>
+<circle cx="803.6" cy="21.9" r="0.55" fill="#22D3EE" opacity="0.50" class="tw" style="animation-delay:1.7s"/>
+<circle cx="487.4" cy="270.0" r="0.55" fill="#F0F2FA" opacity="0.57" class="tw" style="animation-delay:2.2s"/>
+<circle cx="635.2" cy="27.6" r="0.95" fill="#FFD98A" opacity="0.27" class="tw" style="animation-delay:0.5s"/>
+<circle cx="869.3" cy="178.4" r="1.25" fill="#22D3EE" opacity="0.37" class="tw" style="animation-delay:0.3s"/>
+<circle cx="137.9" cy="189.4" r="0.55" fill="#22D3EE" opacity="0.69"/>
+<circle cx="708.0" cy="228.6" r="0.55" fill="#22D3EE" opacity="0.48"/>
+<circle cx="202.1" cy="18.7" r="1.25" fill="#F0F2FA" opacity="0.50" class="tw" style="animation-delay:1.4s"/>
+<circle cx="275.7" cy="205.8" r="1.25" fill="#F0F2FA" opacity="0.73"/>
+<circle cx="655.6" cy="292.8" r="1.25" fill="#22D3EE" opacity="0.63" class="tw" style="animation-delay:2.5s"/>
+<circle cx="430.1" cy="77.9" r="0.95" fill="#FFD98A" opacity="0.52"/>
+<circle cx="171.3" cy="45.5" r="1.25" fill="#F0F2FA" opacity="0.56"/>
+<circle cx="527.9" cy="13.5" r="0.55" fill="#F0F2FA" opacity="0.36"/>
+<circle cx="305.6" cy="220.8" r="0.55" fill="#FFD98A" opacity="0.30"/>
+<circle cx="533.3" cy="13.7" r="1.25" fill="#F0F2FA" opacity="0.38"/>
+<circle cx="578.0" cy="239.4" r="0.55" fill="#F0F2FA" opacity="0.25"/>
+<circle cx="658.2" cy="154.8" r="0.75" fill="#22D3EE" opacity="0.63"/>
+<g class="sh" style="animation-duration:10.2s;animation-delay:0.8s"><g transform="translate(488.7 65.6) rotate(-30)"><rect x="0" y="-0.75" width="46.2" height="1.5" rx="0.75" fill="url(#meteor-grad)"/><circle cx="0" cy="0" r="1.4" fill="#FFFFFF"/></g></g>
+<g class="sh" style="animation-duration:9.0s;animation-delay:3.9s"><g transform="translate(802.8 196.4) rotate(-30)"><rect x="0" y="-0.75" width="49.4" height="1.5" rx="0.75" fill="url(#meteor-grad)"/><circle cx="0" cy="0" r="1.4" fill="#FFFFFF"/></g></g>
+<text x="36" y="36" class="mono" font-size="11.5" letter-spacing="1.2" fill="#22D3EE">EXPERIENCE &amp; EDUCATION // VERIFIED TIMELINE</text>
+<line x1="48" y1="68" x2="48" y2="314" stroke="#1D202B" stroke-width="1.2"/>
+<circle cx="48" cy="72" r="4.5" fill="#000000" stroke="#22D3EE" stroke-width="1.6"/><rect x="70.0" y="54.0" width="814.0" height="46.0" rx="10.0" fill="#090A0F" fill-opacity="0.58" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/><text x="86" y="72" class="sans" font-size="13.5" font-weight="700" fill="#F0F2FA">Maximus Atlas  <tspan font-weight="400" fill="#22D3EE">·  Frontend Developer Intern</tspan></text><text x="868" y="72" text-anchor="end" class="mono" font-size="10.5" fill="#969DB8">May 2026 – Jul 2026</text><text x="86" y="90" class="sans" font-size="12" fill="#969DB8">Remote front-end engineering internship; completion certified by Maximus Atlas.</text>
+<circle cx="48" cy="128" r="4.5" fill="#000000" stroke="#8B6CFF" stroke-width="1.6"/><rect x="70.0" y="110.0" width="814.0" height="46.0" rx="10.0" fill="#090A0F" fill-opacity="0.58" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/><text x="86" y="128" class="sans" font-size="13.5" font-weight="700" fill="#F0F2FA">Elite Coders Summer of Code (ECSoC) 2026  <tspan font-weight="400" fill="#8B6CFF">·  Project Admin &amp; Campus Lead</tspan></text><text x="868" y="128" text-anchor="end" class="mono" font-size="10.5" fill="#969DB8">2026</text><text x="86" y="146" class="sans" font-size="12" fill="#969DB8">Maintained CryptoViz (Next.js + Web Workers); built GitHub Actions triage &amp; onboarding.</text>
+<circle cx="48" cy="184" r="4.5" fill="#000000" stroke="#FFD98A" stroke-width="1.6"/><rect x="70.0" y="166.0" width="814.0" height="46.0" rx="10.0" fill="#090A0F" fill-opacity="0.58" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/><text x="86" y="184" class="sans" font-size="13.5" font-weight="700" fill="#F0F2FA">Elite Coders Winter of Code (ECWoC&#x27;26)  <tspan font-weight="400" fill="#FFD98A">·  Project Admin</tspan></text><text x="868" y="184" text-anchor="end" class="mono" font-size="10.5" fill="#969DB8">Jan 2026 – Mar 2026</text><text x="86" y="202" class="sans" font-size="12" fill="#969DB8">Reviewed 300+ PRs, mentored 50+ contributors, and introduced feedback templates.</text>
+<circle cx="48" cy="240" r="4.5" fill="#000000" stroke="#6EE7B7" stroke-width="1.6"/><rect x="70.0" y="222.0" width="814.0" height="46.0" rx="10.0" fill="#090A0F" fill-opacity="0.58" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/><text x="86" y="240" class="sans" font-size="13.5" font-weight="700" fill="#F0F2FA">LearnIT  <tspan font-weight="400" fill="#6EE7B7">·  Senior Coordinator, Web Developer</tspan></text><text x="868" y="240" text-anchor="end" class="mono" font-size="10.5" fill="#969DB8">May 2025 – Apr 2026</text><text x="86" y="258" class="sans" font-size="12" fill="#969DB8">Coordinated technical initiatives and web engineering activities.</text>
+<circle cx="48" cy="296" r="4.5" fill="#000000" stroke="#FF7A90" stroke-width="1.6"/><rect x="70.0" y="278.0" width="814.0" height="46.0" rx="10.0" fill="#090A0F" fill-opacity="0.58" stroke="#2A2E3D" stroke-opacity="0.65" stroke-width="1"/><text x="86" y="296" class="sans" font-size="13.5" font-weight="700" fill="#F0F2FA">GirlScript Summer of Code (GSSoC&#x27;25)  <tspan font-weight="400" fill="#FF7A90">·  Open Source Contributor</tspan></text><text x="868" y="296" text-anchor="end" class="mono" font-size="10.5" fill="#969DB8">Jul 2025 – Oct 2025</text><text x="86" y="314" class="sans" font-size="12" fill="#969DB8">Contributed features and bug fixes across open-source repositories.</text>
+<rect x="36.0" y="342.0" width="848.0" height="42.0" rx="11.0" fill="#090A0F" fill-opacity="0.68" stroke="#2A2E3D" stroke-opacity="0.72" stroke-width="1"/>
+<text x="54" y="367" class="mono" font-size="10.5" letter-spacing="1.0" fill="#FFD98A">EDUCATION</text><text x="144" y="367" class="sans" font-size="13" fill="#F0F2FA">Manipal University Jaipur  <tspan fill="#969DB8">— B.Tech. in Computer Science &amp; Engineering</tspan></text><text x="866" y="367" text-anchor="end" class="mono" font-size="10.5" fill="#969DB8">2024 – 2028 (expected)</text>
+<rect x=".5" y=".5" width="919" height="403" rx="18" fill="none" stroke="#2A2E3D" stroke-opacity=".85"/>
+</svg>

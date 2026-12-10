@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 232" width="920" height="232" role="img" aria-label="Verified Achievements across open-source leadership and community engineering">
+<defs>
+<radialGradient id="neb-violet" cx="10%" cy="4%" r="60%"><stop offset="0" stop-color="#8B6CFF" stop-opacity=".10"/><stop offset="1" stop-color="#8B6CFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb-cyan" cx="94%" cy="96%" r="55%"><stop offset="0" stop-color="#22D3EE" stop-opacity=".08"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb-gold" cx="70%" cy="38%" r="42%"><stop offset="0" stop-color="#FFD98A" stop-opacity=".06"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun-core"><stop offset="0" stop-color="#FFF7DC"/><stop offset=".38" stop-color="#FFD98A"/><stop offset=".78" stop-color="#FF7A90" stop-opacity=".42"/><stop offset="1" stop-color="#FF7A90" stop-opacity="0"/></radialGradient>
+<linearGradient id="meteor-grad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="35%" stop-color="#22D3EE" stop-opacity=".55"/><stop offset="100%" stop-color="#000000" stop-opacity="0"/></linearGradient>
+<style>
+.tw{animation:tw 5.5s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.22}50%{opacity:.95}}@keyframes shoot{0%{opacity:0;transform:translate(0,0)}3%{opacity:.9}14%{opacity:0;transform:translate(-150px,86px)}100%{opacity:0;transform:translate(-150px,86px)}}.sh{opacity:0;animation:shoot 9s ease-out infinite}@media (prefers-reduced-motion:reduce){.tw,.sh{animation:none}}.sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+</style>
+</defs>
+<rect width="920" height="232" rx="18" fill="#000000"/>
+<rect width="920" height="232" rx="18" fill="url(#neb-violet)"/>
+<rect width="920" height="232" rx="18" fill="url(#neb-cyan)"/>
+<rect width="920" height="232" rx="18" fill="url(#neb-gold)"/>
+<circle cx="677.5" cy="209.5" r="0.55" fill="#F0F2FA" opacity="0.53"/>
+<circle cx="248.9" cy="192.4" r="0.95" fill="#FFD98A" opacity="0.44"/>
+<circle cx="508.3" cy="174.1" r="0.55" fill="#22D3EE" opacity="0.22" class="tw" style="animation-delay:1.9s"/>
+<circle cx="94.1" cy="138.3" r="0.75" fill="#F0F2FA" opacity="0.63"/>
+<circle cx="391.7" cy="123.6" r="0.75" fill="#FFD98A" opacity="0.59"/>
+<circle cx="540.4" cy="142.7" r="0.95" fill="#F0F2FA" opacity="0.28" class="tw" style="animation-delay:5.2s"/>
+<circle cx="353.3" cy="138.7" r="0.95" fill="#22D3EE" opacity="0.24"/>
+<circle cx="380.6" cy="199.5" r="0.95" fill="#F0F2FA" opacity="0.43" class="tw" style="animation-delay:5.5s"/>
+<circle cx="356.8" cy="43.2" r="0.75" fill="#F0F2FA" opacity="0.25"/>
+<circle cx="733.5" cy="175.5" r="0.95" fill="#FFD98A" opacity="0.68" class="tw" style="animation-delay:2.1s"/>
+<circle cx="422.3" cy="127.9" r="1.25" fill="#F0F2FA" opacity="0.41"/>
+<circle cx="34.8" cy="121.2" r="0.55" fill="#F0F2FA" opacity="0.44"/>
+<circle cx="235.3" cy="180.7" r="0.75" fill="#22D3EE" opacity="0.68"/>
+<circle cx="616.9" cy="176.1" r="0.55" fill="#FFD98A" opacity="0.52"/>
+<circle cx="872.9" cy="83.7" r="0.95" fill="#22D3EE" opacity="0.27"/>
+<circle cx="493.8" cy="169.3" r="0.95" fill="#F0F2FA" opacity="0.26"/>
+<circle cx="299.7" cy="214.5" r="0.75" fill="#22D3EE" opacity="0.31"/>
+<circle cx="624.0" cy="139.6" r="1.25" fill="#FFD98A" opacity="0.69"/>
+<circle cx="339.8" cy="155.7" r="1.25" fill="#22D3EE" opacity="0.34" class="tw" style="animation-delay:1.4s"/>
+<circle cx="240.6" cy="80.7" r="0.55" fill="#FFD98A" opacity="0.33"/>
+<circle cx="456.4" cy="139.4" r="0.75" fill="#F0F2FA" opacity="0.32"/>
+<circle cx="866.9" cy="70.5" r="1.25" fill="#F0F2FA" opacity="0.68" class="tw" style="animation-delay:1.5s"/>
+<circle cx="110.9" cy="221.3" r="0.55" fill="#FFD98A" opacity="0.30"/>
+<circle cx="287.9" cy="204.2" r="0.55" fill="#22D3EE" opacity="0.24" class="tw" style="animation-delay:5.3s"/>
+<circle cx="315.4" cy="115.7" r="0.55" fill="#F0F2FA" opacity="0.28"/>
+<circle cx="541.8" cy="74.1" r="0.95" fill="#22D3EE" opacity="0.29"/>
+<circle cx="812.3" cy="72.5" r="0.55" fill="#F0F2FA" opacity="0.73" class="tw" style="animation-delay:4.6s"/>
+<circle cx="585.0" cy="64.0" r="0.75" fill="#F0F2FA" opacity="0.53"/>
+<circle cx="19.5" cy="47.6" r="0.75" fill="#F0F2FA" opacity="0.49"/>
+<circle cx="253.2" cy="85.2" r="0.55" fill="#F0F2FA" opacity="0.42"/>
+<circle cx="410.1" cy="180.0" r="1.25" fill="#F0F2FA" opacity="0.66"/>
+<circle cx="524.0" cy="214.0" r="0.95" fill="#F0F2FA" opacity="0.37"/>
+<circle cx="293.5" cy="136.4" r="0.75" fill="#F0F2FA" opacity="0.39"/>
+<circle cx="348.1" cy="91.7" r="0.75" fill="#F0F2FA" opacity="0.24"/>
+<circle cx="562.9" cy="163.9" r="1.25" fill="#F0F2FA" opacity="0.64"/>
+<circle cx="614.2" cy="61.6" r="0.95" fill="#F0F2FA" opacity="0.34"/>
+<circle cx="388.9" cy="95.4" r="0.55" fill="#F0F2FA" opacity="0.38" class="tw" style="animation-delay:3.8s"/>
+<circle cx="91.9" cy="200.5" r="1.25" fill="#F0F2FA" opacity="0.33"/>
+<circle cx="20.0" cy="142.1" r="0.75" fill="#F0F2FA" opacity="0.57" class="tw" style="animation-delay:3.4s"/>
+<circle cx="67.7" cy="196.9" r="1.25" fill="#F0F2FA" opacity="0.51" class="tw" style="animation-delay:0.6s"/>
+<circle cx="121.9" cy="106.2" r="0.95" fill="#22D3EE" opacity="0.26" class="tw" style="animation-delay:4.2s"/>
+<circle cx="661.7" cy="146.5" r="0.75" fill="#FFD98A" opacity="0.57" class="tw" style="animation-delay:5.4s"/>
+<circle cx="417.7" cy="47.2" r="0.55" fill="#22D3EE" opacity="0.47"/>
+<circle cx="510.6" cy="182.8" r="1.25" fill="#FFD98A" opacity="0.55"/>
+<circle cx="428.2" cy="184.2" r="0.55" fill="#22D3EE" opacity="0.24" class="tw" style="animation-delay:2.6s"/>
+<g class="sh" style="animation-duration:7.7s;animation-delay:1.4s"><g transform="translate(725.5 36.8) rotate(-30)"><rect x="0" y="-0.75" width="58.7" height="1.5" rx="0.75" fill="url(#meteor-grad)"/><circle cx="0" cy="0" r="1.4" fill="#FFFFFF"/></g></g>
+<text x="36" y="36" class="mono" font-size="11.5" letter-spacing="1.2" fill="#FFD98A">ACHIEVEMENTS // VERIFIED MILESTONES</text>
+<rect x="36.0" y="52.0" width="416.0" height="48.0" rx="10.0" fill="#090A0F" fill-opacity="0.62" stroke="#2A2E3D" stroke-opacity="0.68" stroke-width="1"/><circle cx="54" cy="76" r="3.5" fill="#22D3EE"/><text x="68" y="73" class="sans" font-size="13.5" font-weight="700" fill="#F0F2FA">Top 5 Project Admin</text><text x="68" y="90" class="sans" font-size="11.5" fill="#969DB8">Elite Coders Summer of Code (ECSoC&#x27;26)</text>
+<rect x="468.0" y="52.0" width="416.0" height="48.0" rx="10.0" fill="#090A0F" fill-opacity="0.62" stroke="#2A2E3D" stroke-opacity="0.68" stroke-width="1"/><circle cx="486" cy="76" r="3.5" fill="#8B6CFF"/><text x="500" y="73" class="sans" font-size="13.5" font-weight="700" fill="#F0F2FA">Top 6 Project Admin</text><text x="500" y="90" class="sans" font-size="11.5" fill="#969DB8">Elite Coders Winter of Code (ECWoC&#x27;26)</text>
+<rect x="36.0" y="112.0" width="416.0" height="48.0" rx="10.0" fill="#090A0F" fill-opacity="0.62" stroke="#2A2E3D" stroke-opacity="0.68" stroke-width="1"/><circle cx="54" cy="136" r="3.5" fill="#6EE7B7"/><text x="68" y="133" class="sans" font-size="13.5" font-weight="700" fill="#F0F2FA">Active Open-Source Contributor</text><text x="68" y="150" class="sans" font-size="11.5" fill="#969DB8">GSSoC&#x27;25 and ECWoC&#x27;26 programs</text>
+<rect x="468.0" y="112.0" width="416.0" height="48.0" rx="10.0" fill="#090A0F" fill-opacity="0.62" stroke="#2A2E3D" stroke-opacity="0.68" stroke-width="1"/><circle cx="486" cy="136" r="3.5" fill="#FFD98A"/><text x="500" y="133" class="sans" font-size="13.5" font-weight="700" fill="#F0F2FA">Mentored 50+ Contributors</text><text x="500" y="150" class="sans" font-size="11.5" fill="#969DB8">Git workflows, code standards &amp; collaboration</text>
+<rect x="36.0" y="172.0" width="416.0" height="48.0" rx="10.0" fill="#090A0F" fill-opacity="0.62" stroke="#2A2E3D" stroke-opacity="0.68" stroke-width="1"/><circle cx="54" cy="196" r="3.5" fill="#FF7A90"/><text x="68" y="193" class="sans" font-size="13.5" font-weight="700" fill="#F0F2FA">Reviewed 500+ PRs</text><text x="68" y="210" class="sans" font-size="11.5" fill="#969DB8">Across multiple open-source projects</text>
+<rect x="468.0" y="172.0" width="416.0" height="48.0" rx="10.0" fill="#090A0F" fill-opacity="0.62" stroke="#2A2E3D" stroke-opacity="0.68" stroke-width="1"/><circle cx="486" cy="196" r="3.5" fill="#22D3EE"/><text x="500" y="193" class="sans" font-size="13.5" font-weight="700" fill="#F0F2FA">Organized 8+ Technical Events</text><text x="500" y="210" class="sans" font-size="11.5" fill="#969DB8">Engaging 200+ student participants</text>
+<rect x=".5" y=".5" width="919" height="231" rx="18" fill="none" stroke="#2A2E3D" stroke-opacity=".85"/>
+</svg>
