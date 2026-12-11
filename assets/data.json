@@ -3,7 +3,7 @@
   "repos": 37,
   "stars": 57,
   "followers": 27,
-  "contribs": 3222,
+  "contribs": 3253,
   "streak": 79,
   "contribs_source": "graphql",
   "top": [
@@ -21,7 +21,7 @@
       "desc": "Financial wellness platform for spending insights, goals & analytics.",
       "desc_source": "verified_readme",
       "lang": "JavaScript",
-      "stars": 11,
+      "stars": 10,
       "forks": 32,
       "homepage": ""
     },
@@ -33,6 +33,15 @@
       "stars": 3,
       "forks": 12,
       "homepage": "https://cyber-gauntlt.vercel.app/"
+    },
+    {
+      "name": "Portfolio_New",
+      "desc": "",
+      "desc_source": "none",
+      "lang": "TypeScript",
+      "stars": 2,
+      "forks": 0,
+      "homepage": "https://portfolio-csxark.vercel.app"
     },
     {
       "name": "Dosha-Predictor",
@@ -51,15 +60,6 @@
       "stars": 2,
       "forks": 0,
       "homepage": "https://algo-viz-nine.vercel.app"
-    },
-    {
-      "name": "Finlo",
-      "desc": "An Expense Tracker",
-      "desc_source": "github",
-      "lang": "TypeScript",
-      "stars": 2,
-      "forks": 0,
-      "homepage": "https://finlo-theta.vercel.app"
     }
   ],
   "repo_index": {
@@ -72,7 +72,7 @@
     },
     "Wealth-Vault": {
       "name": "Wealth-Vault",
-      "stars": 11,
+      "stars": 10,
       "forks": 32,
       "lang": "JavaScript",
       "homepage": ""
@@ -83,6 +83,13 @@
       "forks": 12,
       "lang": "TypeScript",
       "homepage": "https://cyber-gauntlt.vercel.app/"
+    },
+    "Portfolio_New": {
+      "name": "Portfolio_New",
+      "stars": 2,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": "https://portfolio-csxark.vercel.app"
     },
     "Dosha-Predictor": {
       "name": "Dosha-Predictor",
@@ -139,13 +146,6 @@
       "forks": 0,
       "lang": "TypeScript",
       "homepage": "https://pbl-project-umber.vercel.app"
-    },
-    "Portfolio_New": {
-      "name": "Portfolio_New",
-      "stars": 1,
-      "forks": 0,
-      "lang": "TypeScript",
-      "homepage": "https://portfolio-csxark.vercel.app"
     },
     "SMAQMS": {
       "name": "SMAQMS",
@@ -312,37 +312,37 @@
   "langs": [
     [
       "TypeScript",
-      53.26,
+      53.43,
       "#3178c6"
     ],
     [
       "JavaScript",
-      36.76,
+      36.48,
       "#f1e05a"
     ],
     [
       "Python",
-      4.65,
+      4.79,
       "#3572A5"
     ],
     [
       "PLpgSQL",
-      2.55,
+      2.53,
       "#336790"
     ],
     [
       "HTML",
-      1.17,
+      1.16,
       "#e34c26"
     ],
     [
       "CSS",
-      0.87,
+      0.88,
       "#663399"
     ],
     [
       "Jupyter Notebook",
-      0.45,
+      0.44,
       "#DA5B0B"
     ],
     [
@@ -353,5 +353,5 @@
   ],
   "lang_basis": "code",
   "data_source": "graphql",
-  "fetched_at": "2026-12-10T10:32:10Z"
+  "fetched_at": "2026-12-11T05:54:36Z"
 }

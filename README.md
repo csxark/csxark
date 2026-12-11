@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg?v=82ca0f76" alt="Ark Tandon — Software Engineer, Full-Stack Developer, and AI & Generative AI builder. Cosmic Orbit solar system and live GitHub telemetry." width="100%">
+  <img src="assets/hero.svg?v=e1f65c01" alt="Ark Tandon — Software Engineer, Full-Stack Developer, and AI & Generative AI builder. Cosmic Orbit solar system and live GitHub telemetry." width="100%">
 </p>
 
 ## Brightest Stars
@@ -7,18 +7,18 @@
 <p align="center">
 <!--STARS-->
 <a href="https://github.com/csxark/CryptoViz"><img src="assets/brightest-stars/star-1.svg?v=c54a3c8c" alt="1. CryptoViz — 21 stars" width="100%"></a>
-<a href="https://github.com/csxark/Wealth-Vault"><img src="assets/brightest-stars/star-2.svg?v=16f4aa4c" alt="2. Wealth-Vault — 11 stars" width="100%"></a>
+<a href="https://github.com/csxark/Wealth-Vault"><img src="assets/brightest-stars/star-2.svg?v=56d87ad5" alt="2. Wealth-Vault — 10 stars" width="100%"></a>
 <a href="https://github.com/csxark/CyberGauntlet"><img src="assets/brightest-stars/star-3.svg?v=ab4f818c" alt="3. CyberGauntlet — 3 stars" width="100%"></a>
-<a href="https://github.com/csxark/Dosha-Predictor"><img src="assets/brightest-stars/star-4.svg?v=405da14e" alt="4. Dosha-Predictor — 2 stars" width="100%"></a>
-<a href="https://github.com/csxark/AlgoViz"><img src="assets/brightest-stars/star-5.svg?v=9db9fdd3" alt="5. AlgoViz — 2 stars" width="100%"></a>
-<a href="https://github.com/csxark/Finlo"><img src="assets/brightest-stars/star-6.svg?v=3c71306a" alt="6. Finlo — 2 stars" width="100%"></a>
+<a href="https://github.com/csxark/Portfolio_New"><img src="assets/brightest-stars/star-4.svg?v=2ab78e21" alt="4. Portfolio_New — 2 stars" width="100%"></a>
+<a href="https://github.com/csxark/Dosha-Predictor"><img src="assets/brightest-stars/star-5.svg?v=4215432e" alt="5. Dosha-Predictor — 2 stars" width="100%"></a>
+<a href="https://github.com/csxark/AlgoViz"><img src="assets/brightest-stars/star-6.svg?v=e317f49a" alt="6. AlgoViz — 2 stars" width="100%"></a>
 <!--/STARS-->
 </p>
 
 ## Technology Constellation
 
 <p align="center">
-  <img src="assets/elements.svg?v=677f3701" alt="Technology Constellation showing programming language distribution across public repositories" width="100%">
+  <img src="assets/elements.svg?v=89dd22df" alt="Technology Constellation showing programming language distribution across public repositories" width="100%">
 </p>
 
 ## Selected Missions
