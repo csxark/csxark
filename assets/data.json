@@ -3,7 +3,7 @@
   "repos": 37,
   "stars": 57,
   "followers": 27,
-  "contribs": 3253,
+  "contribs": 3256,
   "streak": 79,
   "contribs_source": "graphql",
   "top": [
@@ -201,6 +201,13 @@
       "stars": 0,
       "forks": 0,
       "lang": "TypeScript",
+      "homepage": "https://dev-blocks-sepia.vercel.app"
+    },
+    "CyberDetectionAI": {
+      "name": "CyberDetectionAI",
+      "stars": 0,
+      "forks": 0,
+      "lang": "",
       "homepage": ""
     },
     "Maze-Solver-": {
@@ -219,13 +226,6 @@
     },
     "RAG_Pilot": {
       "name": "RAG_Pilot",
-      "stars": 0,
-      "forks": 0,
-      "lang": "Python",
-      "homepage": ""
-    },
-    "CyberDetectionAI": {
-      "name": "CyberDetectionAI",
       "stars": 0,
       "forks": 0,
       "lang": "Python",
@@ -312,37 +312,37 @@
   "langs": [
     [
       "TypeScript",
-      53.43,
+      53.89,
       "#3178c6"
     ],
     [
       "JavaScript",
-      36.48,
+      36.86,
       "#f1e05a"
     ],
     [
       "Python",
-      4.79,
+      3.93,
       "#3572A5"
     ],
     [
       "PLpgSQL",
-      2.53,
+      2.56,
       "#336790"
     ],
     [
       "HTML",
-      1.16,
+      1.17,
       "#e34c26"
     ],
     [
       "CSS",
-      0.88,
+      0.85,
       "#663399"
     ],
     [
       "Jupyter Notebook",
-      0.44,
+      0.45,
       "#DA5B0B"
     ],
     [
@@ -353,5 +353,5 @@
   ],
   "lang_basis": "code",
   "data_source": "graphql",
-  "fetched_at": "2026-12-11T23:33:45Z"
+  "fetched_at": "2026-12-12T14:50:35Z"
 }
