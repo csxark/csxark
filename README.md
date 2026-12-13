@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg?v=3ef78361" alt="Ark Tandon — Software Engineer, Full-Stack Developer, and AI & Generative AI builder. Cosmic Orbit solar system and live GitHub telemetry." width="100%">
+  <img src="assets/hero.svg?v=0f408a13" alt="Ark Tandon — Software Engineer, Full-Stack Developer, and AI & Generative AI builder. Cosmic Orbit solar system and live GitHub telemetry." width="100%">
 </p>
 
 ## Brightest Stars
@@ -7,7 +7,7 @@
 <p align="center">
 <!--STARS-->
 <a href="https://github.com/csxark/CryptoViz"><img src="assets/brightest-stars/star-1.svg?v=c54a3c8c" alt="1. CryptoViz — 21 stars" width="100%"></a>
-<a href="https://github.com/csxark/Wealth-Vault"><img src="assets/brightest-stars/star-2.svg?v=56d87ad5" alt="2. Wealth-Vault — 10 stars" width="100%"></a>
+<a href="https://github.com/csxark/Wealth-Vault"><img src="assets/brightest-stars/star-2.svg?v=02ea7b8f" alt="2. Wealth-Vault — 9 stars" width="100%"></a>
 <a href="https://github.com/csxark/CyberGauntlet"><img src="assets/brightest-stars/star-3.svg?v=ab4f818c" alt="3. CyberGauntlet — 3 stars" width="100%"></a>
 <a href="https://github.com/csxark/Portfolio_New"><img src="assets/brightest-stars/star-4.svg?v=2ab78e21" alt="4. Portfolio_New — 2 stars" width="100%"></a>
 <a href="https://github.com/csxark/Dosha-Predictor"><img src="assets/brightest-stars/star-5.svg?v=4215432e" alt="5. Dosha-Predictor — 2 stars" width="100%"></a>
@@ -18,13 +18,13 @@
 ## Technology Constellation
 
 <p align="center">
-  <img src="assets/elements.svg?v=5197d4db" alt="Technology Constellation showing programming language distribution across public repositories" width="100%">
+  <img src="assets/elements.svg?v=719ff4d6" alt="Technology Constellation showing programming language distribution across public repositories" width="100%">
 </p>
 
 ## Selected Missions
 
 <p align="center">
-  <a href="https://github.com/csxark/DevBlocks"><img src="assets/missions/mission-devblocks.svg?v=7fc09cb0" alt="Mission 01: DevBlocks — deterministic SVG profile components and CLI" width="100%"></a>
+  <a href="https://github.com/csxark/DevBlocks"><img src="assets/missions/mission-devblocks.svg?v=942e0af6" alt="Mission 01: DevBlocks — deterministic SVG profile components and CLI" width="100%"></a>
   <a href="https://github.com/csxark/CyberDetectionAI"><img src="assets/missions/mission-cyber-detection-ai.svg?v=820be8c3" alt="Mission 02: Cyber Detection AI — safety-first agentic defensive cybersecurity platform" width="100%"></a>
 </p>
 
