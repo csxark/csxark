@@ -1,7 +1,7 @@
 {
   "user": "csxark",
   "repos": 37,
-  "stars": 58,
+  "stars": 59,
   "followers": 27,
   "contribs": 3259,
   "streak": 79,
@@ -24,6 +24,15 @@
       "stars": 9,
       "forks": 32,
       "homepage": ""
+    },
+    {
+      "name": "DevBlocks",
+      "desc": "Component ecosystem for deterministic SVG profile cards and CLI builds.",
+      "desc_source": "verified_readme",
+      "lang": "TypeScript",
+      "stars": 3,
+      "forks": 1,
+      "homepage": "https://dev-blocks-sepia.vercel.app"
     },
     {
       "name": "CyberGauntlet",
@@ -51,15 +60,6 @@
       "stars": 2,
       "forks": 0,
       "homepage": "https://portfolio-csxark.vercel.app"
-    },
-    {
-      "name": "DevBlocks",
-      "desc": "Component ecosystem for deterministic SVG profile cards and CLI builds.",
-      "desc_source": "verified_readme",
-      "lang": "TypeScript",
-      "stars": 2,
-      "forks": 1,
-      "homepage": "https://dev-blocks-sepia.vercel.app"
     }
   ],
   "repo_index": {
@@ -76,6 +76,13 @@
       "forks": 32,
       "lang": "JavaScript",
       "homepage": ""
+    },
+    "DevBlocks": {
+      "name": "DevBlocks",
+      "stars": 3,
+      "forks": 1,
+      "lang": "TypeScript",
+      "homepage": "https://dev-blocks-sepia.vercel.app"
     },
     "CyberGauntlet": {
       "name": "CyberGauntlet",
@@ -97,13 +104,6 @@
       "forks": 0,
       "lang": "TypeScript",
       "homepage": "https://portfolio-csxark.vercel.app"
-    },
-    "DevBlocks": {
-      "name": "DevBlocks",
-      "stars": 2,
-      "forks": 1,
-      "lang": "TypeScript",
-      "homepage": "https://dev-blocks-sepia.vercel.app"
     },
     "Dosha-Predictor": {
       "name": "Dosha-Predictor",
@@ -353,5 +353,5 @@
   ],
   "lang_basis": "code",
   "data_source": "graphql",
-  "fetched_at": "2026-12-16T02:21:57Z"
+  "fetched_at": "2026-12-16T17:15:43Z"
 }
