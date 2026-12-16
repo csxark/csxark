@@ -1,7 +1,7 @@
 {
   "user": "csxark",
   "repos": 37,
-  "stars": 57,
+  "stars": 58,
   "followers": 27,
   "contribs": 3259,
   "streak": 79,
@@ -53,13 +53,13 @@
       "homepage": "https://portfolio-csxark.vercel.app"
     },
     {
-      "name": "Dosha-Predictor",
-      "desc": "AI Ayurvedic Dosha predictor built with XGBoost, FastAPI, and React.",
+      "name": "DevBlocks",
+      "desc": "Component ecosystem for deterministic SVG profile cards and CLI builds.",
       "desc_source": "verified_readme",
       "lang": "TypeScript",
       "stars": 2,
       "forks": 1,
-      "homepage": "https://doshapredictor.vercel.app"
+      "homepage": "https://dev-blocks-sepia.vercel.app"
     }
   ],
   "repo_index": {
@@ -97,6 +97,13 @@
       "forks": 0,
       "lang": "TypeScript",
       "homepage": "https://portfolio-csxark.vercel.app"
+    },
+    "DevBlocks": {
+      "name": "DevBlocks",
+      "stars": 2,
+      "forks": 1,
+      "lang": "TypeScript",
+      "homepage": "https://dev-blocks-sepia.vercel.app"
     },
     "Dosha-Predictor": {
       "name": "Dosha-Predictor",
@@ -139,13 +146,6 @@
       "forks": 0,
       "lang": "Python",
       "homepage": ""
-    },
-    "DevBlocks": {
-      "name": "DevBlocks",
-      "stars": 1,
-      "forks": 0,
-      "lang": "TypeScript",
-      "homepage": "https://dev-blocks-sepia.vercel.app"
     },
     "VedicWell": {
       "name": "VedicWell",
@@ -353,5 +353,5 @@
   ],
   "lang_basis": "code",
   "data_source": "graphql",
-  "fetched_at": "2026-12-15T01:48:46Z"
+  "fetched_at": "2026-12-16T02:21:57Z"
 }

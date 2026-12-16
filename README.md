@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg?v=684e510c" alt="Ark Tandon — Software Engineer, Full-Stack Developer, and AI & Generative AI builder. Cosmic Orbit solar system and live GitHub telemetry." width="100%">
+  <img src="assets/hero.svg?v=02406cd3" alt="Ark Tandon — Software Engineer, Full-Stack Developer, and AI & Generative AI builder. Cosmic Orbit solar system and live GitHub telemetry." width="100%">
 </p>
 
 ## Brightest Stars
@@ -11,7 +11,7 @@
 <a href="https://github.com/csxark/CyberGauntlet"><img src="assets/brightest-stars/star-3.svg?v=ab4f818c" alt="3. CyberGauntlet — 3 stars" width="100%"></a>
 <a href="https://github.com/csxark/AlgoViz"><img src="assets/brightest-stars/star-4.svg?v=0aa6403e" alt="4. AlgoViz — 2 stars" width="100%"></a>
 <a href="https://github.com/csxark/Portfolio_New"><img src="assets/brightest-stars/star-5.svg?v=1f9afc4b" alt="5. Portfolio_New — 2 stars" width="100%"></a>
-<a href="https://github.com/csxark/Dosha-Predictor"><img src="assets/brightest-stars/star-6.svg?v=67ec1566" alt="6. Dosha-Predictor — 2 stars" width="100%"></a>
+<a href="https://github.com/csxark/DevBlocks"><img src="assets/brightest-stars/star-6.svg?v=eb8551cb" alt="6. DevBlocks — 2 stars" width="100%"></a>
 <!--/STARS-->
 </p>
 
@@ -24,7 +24,7 @@
 ## Selected Missions
 
 <p align="center">
-  <a href="https://github.com/csxark/DevBlocks"><img src="assets/missions/mission-devblocks.svg?v=942e0af6" alt="Mission 01: DevBlocks — deterministic SVG profile components and CLI" width="100%"></a>
+  <a href="https://github.com/csxark/DevBlocks"><img src="assets/missions/mission-devblocks.svg?v=6afd005b" alt="Mission 01: DevBlocks — deterministic SVG profile components and CLI" width="100%"></a>
   <a href="https://github.com/csxark/CyberDetectionAI"><img src="assets/missions/mission-cyber-detection-ai.svg?v=820be8c3" alt="Mission 02: Cyber Detection AI — safety-first agentic defensive cybersecurity platform" width="100%"></a>
 </p>
 
