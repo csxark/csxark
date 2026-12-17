@@ -1,9 +1,9 @@
 {
   "user": "csxark",
   "repos": 37,
-  "stars": 59,
+  "stars": 62,
   "followers": 27,
-  "contribs": 3259,
+  "contribs": 3260,
   "streak": 79,
   "contribs_source": "graphql",
   "top": [
@@ -30,7 +30,7 @@
       "desc": "Component ecosystem for deterministic SVG profile cards and CLI builds.",
       "desc_source": "verified_readme",
       "lang": "TypeScript",
-      "stars": 3,
+      "stars": 4,
       "forks": 1,
       "homepage": "https://dev-blocks-sepia.vercel.app"
     },
@@ -44,22 +44,22 @@
       "homepage": "https://cyber-gauntlt.vercel.app/"
     },
     {
-      "name": "AlgoViz",
-      "desc": "Interactive DSA visualizer with step-by-step algorithm playback.",
+      "name": "VedicWell",
+      "desc": "Ayurvedic Dosha assessment and wellness platform with XGBoost & FastAPI.",
       "desc_source": "verified_readme",
       "lang": "TypeScript",
       "stars": 2,
       "forks": 0,
-      "homepage": "https://algo-viz-nine.vercel.app"
+      "homepage": "https://pbl-project-umber.vercel.app"
     },
     {
-      "name": "Portfolio_New",
+      "name": "csxark",
       "desc": "",
       "desc_source": "none",
-      "lang": "TypeScript",
+      "lang": "Python",
       "stars": 2,
       "forks": 0,
-      "homepage": "https://portfolio-csxark.vercel.app"
+      "homepage": ""
     }
   ],
   "repo_index": {
@@ -79,7 +79,7 @@
     },
     "DevBlocks": {
       "name": "DevBlocks",
-      "stars": 3,
+      "stars": 4,
       "forks": 1,
       "lang": "TypeScript",
       "homepage": "https://dev-blocks-sepia.vercel.app"
@@ -90,6 +90,20 @@
       "forks": 12,
       "lang": "TypeScript",
       "homepage": "https://cyber-gauntlt.vercel.app/"
+    },
+    "VedicWell": {
+      "name": "VedicWell",
+      "stars": 2,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": "https://pbl-project-umber.vercel.app"
+    },
+    "csxark": {
+      "name": "csxark",
+      "stars": 2,
+      "forks": 0,
+      "lang": "Python",
+      "homepage": ""
     },
     "AlgoViz": {
       "name": "AlgoViz",
@@ -139,20 +153,6 @@
       "forks": 0,
       "lang": "HTML",
       "homepage": "https://jeevmitr.vercel.app"
-    },
-    "csxark": {
-      "name": "csxark",
-      "stars": 1,
-      "forks": 0,
-      "lang": "Python",
-      "homepage": ""
-    },
-    "VedicWell": {
-      "name": "VedicWell",
-      "stars": 1,
-      "forks": 0,
-      "lang": "TypeScript",
-      "homepage": "https://pbl-project-umber.vercel.app"
     },
     "SMAQMS": {
       "name": "SMAQMS",
@@ -353,5 +353,5 @@
   ],
   "lang_basis": "code",
   "data_source": "graphql",
-  "fetched_at": "2026-12-16T17:15:43Z"
+  "fetched_at": "2026-12-17T00:06:45Z"
 }
