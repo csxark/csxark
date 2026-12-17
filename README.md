@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg?v=76407f0f" alt="Ark Tandon — Software Engineer, Full-Stack Developer, and AI & Generative AI builder. Cosmic Orbit solar system and live GitHub telemetry." width="100%">
+  <img src="assets/hero.svg?v=415c01e2" alt="Ark Tandon — Software Engineer, Full-Stack Developer, and AI & Generative AI builder. Cosmic Orbit solar system and live GitHub telemetry." width="100%">
 </p>
 
 ## Brightest Stars
@@ -10,8 +10,8 @@
 <a href="https://github.com/csxark/Wealth-Vault"><img src="assets/brightest-stars/star-2.svg?v=02ea7b8f" alt="2. Wealth-Vault — 9 stars" width="100%"></a>
 <a href="https://github.com/csxark/DevBlocks"><img src="assets/brightest-stars/star-3.svg?v=fcf72e85" alt="3. DevBlocks — 4 stars" width="100%"></a>
 <a href="https://github.com/csxark/CyberGauntlet"><img src="assets/brightest-stars/star-4.svg?v=d94616cd" alt="4. CyberGauntlet — 3 stars" width="100%"></a>
-<a href="https://github.com/csxark/VedicWell"><img src="assets/brightest-stars/star-5.svg?v=a9bffff4" alt="5. VedicWell — 2 stars" width="100%"></a>
-<a href="https://github.com/csxark/csxark"><img src="assets/brightest-stars/star-6.svg?v=58d003c0" alt="6. csxark — 2 stars" width="100%"></a>
+<a href="https://github.com/csxark/csxark"><img src="assets/brightest-stars/star-5.svg?v=1d889a05" alt="5. csxark — 2 stars" width="100%"></a>
+<a href="https://github.com/csxark/VedicWell"><img src="assets/brightest-stars/star-6.svg?v=e32974ef" alt="6. VedicWell — 2 stars" width="100%"></a>
 <!--/STARS-->
 </p>
 

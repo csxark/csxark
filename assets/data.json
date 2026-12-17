@@ -44,15 +44,6 @@
       "homepage": "https://cyber-gauntlt.vercel.app/"
     },
     {
-      "name": "VedicWell",
-      "desc": "Ayurvedic Dosha assessment and wellness platform with XGBoost & FastAPI.",
-      "desc_source": "verified_readme",
-      "lang": "TypeScript",
-      "stars": 2,
-      "forks": 0,
-      "homepage": "https://pbl-project-umber.vercel.app"
-    },
-    {
       "name": "csxark",
       "desc": "",
       "desc_source": "none",
@@ -60,6 +51,15 @@
       "stars": 2,
       "forks": 0,
       "homepage": ""
+    },
+    {
+      "name": "VedicWell",
+      "desc": "Ayurvedic Dosha assessment and wellness platform with XGBoost & FastAPI.",
+      "desc_source": "verified_readme",
+      "lang": "TypeScript",
+      "stars": 2,
+      "forks": 0,
+      "homepage": "https://pbl-project-umber.vercel.app"
     }
   ],
   "repo_index": {
@@ -91,19 +91,19 @@
       "lang": "TypeScript",
       "homepage": "https://cyber-gauntlt.vercel.app/"
     },
-    "VedicWell": {
-      "name": "VedicWell",
-      "stars": 2,
-      "forks": 0,
-      "lang": "TypeScript",
-      "homepage": "https://pbl-project-umber.vercel.app"
-    },
     "csxark": {
       "name": "csxark",
       "stars": 2,
       "forks": 0,
       "lang": "Python",
       "homepage": ""
+    },
+    "VedicWell": {
+      "name": "VedicWell",
+      "stars": 2,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": "https://pbl-project-umber.vercel.app"
     },
     "AlgoViz": {
       "name": "AlgoViz",
@@ -353,5 +353,5 @@
   ],
   "lang_basis": "code",
   "data_source": "graphql",
-  "fetched_at": "2026-12-17T00:06:45Z"
+  "fetched_at": "2026-12-17T05:54:26Z"
 }
