@@ -1,7 +1,7 @@
 {
   "user": "csxark",
   "repos": 36,
-  "stars": 62,
+  "stars": 63,
   "followers": 27,
   "contribs": 3266,
   "streak": 79,
@@ -161,6 +161,13 @@
       "lang": "TypeScript",
       "homepage": "https://smaqms.vercel.app"
     },
+    "RAG_Pilot": {
+      "name": "RAG_Pilot",
+      "stars": 1,
+      "forks": 0,
+      "lang": "Python",
+      "homepage": ""
+    },
     "Next_Word_Predictor_Model": {
       "name": "Next_Word_Predictor_Model",
       "stars": 1,
@@ -212,13 +219,6 @@
     },
     "Strategic-Decision-Making-in-Cloud-Resource-Allocation": {
       "name": "Strategic-Decision-Making-in-Cloud-Resource-Allocation",
-      "stars": 0,
-      "forks": 0,
-      "lang": "Python",
-      "homepage": ""
-    },
-    "RAG_Pilot": {
-      "name": "RAG_Pilot",
       "stars": 0,
       "forks": 0,
       "lang": "Python",
@@ -346,5 +346,5 @@
   ],
   "lang_basis": "code",
   "data_source": "graphql",
-  "fetched_at": "2026-12-19T17:08:49Z"
+  "fetched_at": "2026-12-19T21:20:36Z"
 }
