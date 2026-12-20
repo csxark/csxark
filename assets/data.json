@@ -3,7 +3,7 @@
   "repos": 36,
   "stars": 63,
   "followers": 27,
-  "contribs": 3266,
+  "contribs": 3267,
   "streak": 79,
   "contribs_source": "graphql",
   "top": [
@@ -210,6 +210,13 @@
       "lang": "HTML",
       "homepage": ""
     },
+    "NovaGraph": {
+      "name": "NovaGraph",
+      "stars": 0,
+      "forks": 0,
+      "lang": "JavaScript",
+      "homepage": ""
+    },
     "Maze-Solver-": {
       "name": "Maze-Solver-",
       "stars": 0,
@@ -230,13 +237,6 @@
       "forks": 3,
       "lang": "TypeScript",
       "homepage": "https://iic-3-0.vercel.app"
-    },
-    "NovaGraph": {
-      "name": "NovaGraph",
-      "stars": 0,
-      "forks": 0,
-      "lang": "Python",
-      "homepage": ""
     },
     "React-Js-Mini-Projects": {
       "name": "React-Js-Mini-Projects",
@@ -305,17 +305,17 @@
   "langs": [
     [
       "TypeScript",
-      54.49,
+      54.63,
       "#3178c6"
     ],
     [
       "JavaScript",
-      36.38,
+      36.88,
       "#f1e05a"
     ],
     [
       "Python",
-      3.88,
+      3.27,
       "#3572A5"
     ],
     [
@@ -330,7 +330,7 @@
     ],
     [
       "CSS",
-      0.85,
+      0.84,
       "#663399"
     ],
     [
@@ -346,5 +346,5 @@
   ],
   "lang_basis": "code",
   "data_source": "graphql",
-  "fetched_at": "2026-12-19T21:20:36Z"
+  "fetched_at": "2026-12-20T05:03:22Z"
 }
