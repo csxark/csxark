@@ -1,9 +1,9 @@
 {
   "user": "csxark",
-  "repos": 36,
+  "repos": 37,
   "stars": 63,
   "followers": 27,
-  "contribs": 3262,
+  "contribs": 3263,
   "streak": 79,
   "contribs_source": "graphql",
   "top": [
@@ -210,6 +210,13 @@
       "lang": "HTML",
       "homepage": ""
     },
+    "Twiggy-Genie": {
+      "name": "Twiggy-Genie",
+      "stars": 0,
+      "forks": 0,
+      "lang": "Python",
+      "homepage": ""
+    },
     "NovaGraph": {
       "name": "NovaGraph",
       "stars": 0,
@@ -305,22 +312,22 @@
   "langs": [
     [
       "TypeScript",
-      54.63,
+      54.38,
       "#3178c6"
     ],
     [
       "JavaScript",
-      36.88,
+      36.72,
       "#f1e05a"
     ],
     [
       "Python",
-      3.27,
+      3.7,
       "#3572A5"
     ],
     [
       "PLpgSQL",
-      2.53,
+      2.52,
       "#336790"
     ],
     [
@@ -346,5 +353,5 @@
   ],
   "lang_basis": "code",
   "data_source": "graphql",
-  "fetched_at": "2026-12-22T14:03:51Z"
+  "fetched_at": "2026-12-22T23:09:11Z"
 }
