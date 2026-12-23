@@ -7,7 +7,7 @@
 <p align="center">
 <!--STARS-->
 <a href="https://github.com/csxark/CryptoViz"><img src="assets/brightest-stars/star-1.svg?v=c54a3c8c" alt="1. CryptoViz — 21 stars" width="100%"></a>
-<a href="https://github.com/csxark/Wealth-Vault"><img src="assets/brightest-stars/star-2.svg?v=02ea7b8f" alt="2. Wealth-Vault — 9 stars" width="100%"></a>
+<a href="https://github.com/csxark/Wealth-Vault"><img src="assets/brightest-stars/star-2.svg?v=109d02cc" alt="2. Wealth-Vault — 9 stars" width="100%"></a>
 <a href="https://github.com/csxark/DevBlocks"><img src="assets/brightest-stars/star-3.svg?v=fcf72e85" alt="3. DevBlocks — 4 stars" width="100%"></a>
 <a href="https://github.com/csxark/CyberGauntlet"><img src="assets/brightest-stars/star-4.svg?v=d94616cd" alt="4. CyberGauntlet — 3 stars" width="100%"></a>
 <a href="https://github.com/csxark/csxark"><img src="assets/brightest-stars/star-5.svg?v=1d889a05" alt="5. csxark — 2 stars" width="100%"></a>
