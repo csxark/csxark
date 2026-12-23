@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg?v=f3c331a1" alt="Ark Tandon — Software Engineer, Full-Stack Developer, and AI & Generative AI builder. Cosmic Orbit solar system and live GitHub telemetry." width="100%">
+  <img src="assets/hero.svg?v=6347aa42" alt="Ark Tandon — Software Engineer, Full-Stack Developer, and AI & Generative AI builder. Cosmic Orbit solar system and live GitHub telemetry." width="100%">
 </p>
 
 ## Brightest Stars
