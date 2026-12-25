@@ -3,7 +3,7 @@
   "repos": 37,
   "stars": 63,
   "followers": 27,
-  "contribs": 3275,
+  "contribs": 3276,
   "streak": 79,
   "contribs_source": "graphql",
   "top": [
@@ -215,7 +215,7 @@
       "stars": 0,
       "forks": 0,
       "lang": "Python",
-      "homepage": ""
+      "homepage": "https://twiggy-genie-psi-ruddy.vercel.app"
     },
     "NovaGraph": {
       "name": "NovaGraph",
@@ -312,22 +312,22 @@
   "langs": [
     [
       "TypeScript",
-      54.29,
+      54.25,
       "#3178c6"
     ],
     [
       "JavaScript",
-      36.36,
+      36.31,
       "#f1e05a"
     ],
     [
       "Python",
-      4.19,
+      4.29,
       "#3572A5"
     ],
     [
       "PLpgSQL",
-      2.5,
+      2.49,
       "#336790"
     ],
     [
@@ -353,5 +353,5 @@
   ],
   "lang_basis": "code",
   "data_source": "graphql",
-  "fetched_at": "2026-12-25T13:49:40Z"
+  "fetched_at": "2026-12-25T22:57:24Z"
 }
