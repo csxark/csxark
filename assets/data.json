@@ -1,9 +1,9 @@
 {
   "user": "csxark",
-  "repos": 37,
+  "repos": 38,
   "stars": 63,
   "followers": 28,
-  "contribs": 3303,
+  "contribs": 3312,
   "streak": 79,
   "contribs_source": "graphql",
   "top": [
@@ -210,6 +210,13 @@
       "lang": "HTML",
       "homepage": ""
     },
+    "Monolith-MCP": {
+      "name": "Monolith-MCP",
+      "stars": 0,
+      "forks": 0,
+      "lang": "TypeScript",
+      "homepage": "https://monolith-mcp.vercel.app"
+    },
     "Twiggy-Genie": {
       "name": "Twiggy-Genie",
       "stars": 0,
@@ -312,46 +319,46 @@
   "langs": [
     [
       "TypeScript",
-      54.25,
+      55.24,
       "#3178c6"
     ],
     [
       "JavaScript",
-      36.05,
+      35.25,
       "#f1e05a"
     ],
     [
       "Python",
-      4.25,
+      4.16,
       "#3572A5"
     ],
     [
       "PLpgSQL",
-      2.47,
+      2.42,
       "#336790"
     ],
     [
       "CSS",
-      1.17,
+      1.15,
       "#663399"
     ],
     [
       "HTML",
-      1.14,
+      1.13,
       "#e34c26"
     ],
     [
       "Jupyter Notebook",
-      0.43,
+      0.42,
       "#DA5B0B"
     ],
     [
       "MDX",
-      0.15,
+      0.14,
       "#fcb32c"
     ]
   ],
   "lang_basis": "code",
   "data_source": "graphql",
-  "fetched_at": "2027-01-01T06:57:09Z"
+  "fetched_at": "2027-01-01T19:53:59Z"
 }
